@@ -65,10 +65,7 @@ function walk(dir, out = []) {
 }
 
 const allFiles = walk(dist);
-// Search Console ownership files (public/google<hex>.html) are not pages.
-const htmlFiles = allFiles.filter(
-  (f) => f.endsWith('.html') && !/(^|\/)google[0-9a-f]+\.html$/.test(f),
-);
+const htmlFiles = allFiles.filter((f) => f.endsWith('.html'));
 
 /** dist path → site path, e.g. dist/client/about/index.html → /about/ */
 function sitePath(file) {
