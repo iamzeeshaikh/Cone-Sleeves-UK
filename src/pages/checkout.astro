@@ -1,0 +1,239 @@
+---
+/**
+ * Checkout for the product-page order box. No card is taken here: the order
+ * is emailed to the office and paid by PayPal invoice or bank transfer after
+ * the digital proof. Lines live in localStorage (public/scripts/checkout.js);
+ * /api/order/ re-prices every line from src/config/order.ts. Noindex and
+ * absent from the sitemap (NOINDEX_PATHS in astro.config.mjs).
+ */
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import Breadcrumbs from '~/components/Breadcrumbs.astro';
+import FormSeals from '~/components/FormSeals.astro';
+import { CONTACT, TEL_HREF } from '~/config/site';
+import {
+  UNIT_PRICE, UNIT_PRICE_TEXT, PACK_QTY, MAX_QTY, SHIP_COUNTRIES, PAYMENT_METHODS, DELIVERY_LINE, catalog,
+} from '~/config/order';
+
+const path = '/checkout/';
+const cfg = { catalog: catalog(), unit: UNIT_PRICE, pack: PACK_QTY, max: MAX_QTY, phone: CONTACT.phoneDisplay, email: CONTACT.email };
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Checkout', path },
+];
+const f = 'co';
+---
+
+<BaseLayout
+  title="Checkout | Cone Sleeves UK"
+  description="Place your custom printed packaging order: add a UK delivery address, choose PayPal invoice or bank transfer after the digital proof, and we confirm by email."
+  path={path}
+  noindex
+  whatsappContext="an order I am placing"
+>
+  <Breadcrumbs crumbs={crumbs} />
+
+  <section class="checkout-page">
+    <div class="wrap">
+      <p class="eyebrow">Checkout</p>
+      <h1>Your Order</h1>
+      <p class="lede checkout-lede">
+        Every unit is {UNIT_PRICE_TEXT}, in runs of {PACK_QTY}, delivered on national carriers to any UK address.
+        Nothing is printed or paid before you approve a digital proof on the die line.
+      </p>
+
+      <form id="checkout-form" class="checkout" method="post" action="/api/order/" enctype="multipart/form-data" novalidate>
+        <div class="checkout-main">
+          <section class="co-block">
+            <h2 class="co-h"><span class="co-step">1</span>Your details</h2>
+            <div class="field-grid">
+              <p class="field">
+                <label for={`${f}-name`}>Full name <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id={`${f}-name`} name="name" autocomplete="name" required maxlength="120" />
+                <span class="err" data-err-for="name"></span>
+              </p>
+              <p class="field">
+                <label for={`${f}-company`}>Business name</label>
+                <input type="text" id={`${f}-company`} name="company" autocomplete="organization" maxlength="140" />
+              </p>
+              <p class="field">
+                <label for={`${f}-email`}>Email <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id={`${f}-email`} name="email" autocomplete="email" inputmode="email" required maxlength="160" />
+                <span class="err" data-err-for="email"></span>
+              </p>
+              <p class="field">
+                <label for={`${f}-phone`}>Phone <span class="req" aria-hidden="true">*</span></label>
+                <input type="tel" id={`${f}-phone`} name="phone" autocomplete="tel" inputmode="tel" required maxlength="40" />
+                <span class="err" data-err-for="phone"></span>
+              </p>
+            </div>
+          </section>
+
+          <section class="co-block">
+            <h2 class="co-h"><span class="co-step">2</span>Delivery address</h2>
+            <p class="co-note">{DELIVERY_LINE} We deliver to UK addresses only.</p>
+            <div class="field-grid">
+              <p class="field field-wide">
+                <label for={`${f}-country`}>Country <span class="req" aria-hidden="true">*</span></label>
+                <select id={`${f}-country`} name="country" autocomplete="country" required>
+                  {SHIP_COUNTRIES.map((c) => <option value={c.code}>{c.name}</option>)}
+                </select>
+              </p>
+              <p class="field field-wide">
+                <label for={`${f}-address1`}>Street address <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id={`${f}-address1`} name="address1" autocomplete="address-line1" required maxlength="200" />
+                <span class="err" data-err-for="address1"></span>
+              </p>
+              <p class="field field-wide">
+                <label for={`${f}-address2`}>Unit, floor or building</label>
+                <input type="text" id={`${f}-address2`} name="address2" autocomplete="address-line2" maxlength="200" />
+              </p>
+              <p class="field">
+                <label for={`${f}-city`}>Town or city <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id={`${f}-city`} name="city" autocomplete="address-level2" required maxlength="100" />
+                <span class="err" data-err-for="city"></span>
+              </p>
+              <p class="field">
+                <label for={`${f}-region`}>County</label>
+                <input type="text" id={`${f}-region`} name="region" autocomplete="address-level1" maxlength="60" />
+              </p>
+              <p class="field">
+                <label for={`${f}-postal`}>Postcode <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id={`${f}-postal`} name="postal" autocomplete="postal-code" required maxlength="20" />
+                <span class="err" data-err-for="postal"></span>
+              </p>
+            </div>
+          </section>
+
+          <fieldset class="co-block">
+            <legend class="co-h"><span class="co-step">3</span>Payment</legend>
+            <p class="co-note">No card is taken on this site. Choose how we invoice you once the proof is approved.</p>
+            <div class="pay-choice">
+              {PAYMENT_METHODS.map((method, index) => (
+                <label>
+                  <input type="radio" name="payment" value={method.id} checked={index === 0} />
+                  <span><strong>{method.name}</strong><small>{method.detail}</small></span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+
+          <section class="co-block">
+            <h2 class="co-h"><span class="co-step">4</span>Artwork and notes</h2>
+            <p class="co-note">
+              Optional now. You can also email artwork after ordering, and we ask for anything missing before the proof.
+              File requirements are in our <a href="/artwork-guidelines/">artwork guidelines</a>.
+            </p>
+            <div class="field-grid">
+              <p class="field field-wide">
+                <label for={`${f}-artwork`}>Artwork (optional)</label>
+                <input type="file" id={`${f}-artwork`} name="artwork" accept=".pdf,.ai,.eps,.svg,.png,.jpg,.jpeg,.zip" aria-describedby={`${f}-artwork-help`} />
+                <span class="help" id={`${f}-artwork-help`}>PDF, AI, EPS, SVG, PNG, JPG or ZIP. Up to 10&nbsp;MB.</span>
+              </p>
+              <p class="field field-wide">
+                <label for={`${f}-notes`}>Size, board, print colours or deadline</label>
+                <textarea id={`${f}-notes`} name="notes" rows="4" maxlength="3000" placeholder="The cone or product it fits, board and finish, print colours, the date you need it by"></textarea>
+              </p>
+            </div>
+            <div class="hp-field" aria-hidden="true">
+              <label for={`${f}-website`}>Website</label>
+              <input type="text" id={`${f}-website`} name="website" tabindex="-1" autocomplete="off" />
+            </div>
+            <input type="hidden" name="submitted_at" value="" />
+            <input type="hidden" name="source_url" value="" />
+            <input type="hidden" name="items" value="[]" />
+          </section>
+        </div>
+
+        <aside class="checkout-side">
+          <div class="co-block co-summary">
+            <h2 class="co-h">Order summary</h2>
+            <p class="co-note"><span data-order-count>0 items</span> at {UNIT_PRICE_TEXT} per unit</p>
+            <table class="olines">
+              <tbody data-lines>
+                <tr><td colspan="2" class="olines-empty">Your order is empty. <a href="/products/">Choose a product</a> to add it here.</td></tr>
+              </tbody>
+            </table>
+            <table class="osum">
+              <tbody>
+                <tr><td>Carriage</td><td class="r osum-note">Confirmed on your invoice</td></tr>
+                <tr><th scope="row">Total</th><td class="r" data-grand>£0.00</td></tr>
+              </tbody>
+            </table>
+            <p class="co-hint">
+              Prices in pounds sterling, excluding VAT and carriage. The lead time for your job is confirmed with the proof.
+            </p>
+            <p class="form-status" role="status" aria-live="polite" data-status></p>
+            <button type="submit" class="btn btn-primary co-place" data-place disabled>Place order</button>
+            <FormSeals />
+            <p class="co-links">
+              By placing the order you agree to our <a href="/terms-and-conditions/">terms and conditions</a>,
+              <a href="/delivery-information/">delivery information</a> and <a href="/returns-and-refunds/">returns and refunds</a> terms.
+              Questions? Call <a href={TEL_HREF}>{CONTACT.phoneDisplay}</a> or email <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>.
+            </p>
+          </div>
+        </aside>
+      </form>
+    </div>
+  </section>
+
+  <script is:inline define:vars={{ cfg }}>window.CSUK_CHECKOUT = cfg;</script>
+  <script src="/scripts/checkout.js" defer is:inline></script>
+</BaseLayout>
+
+<style is:global>
+  .checkout-page { padding-block: var(--space-l) var(--space-2xl); }
+  .checkout-page h1 { margin-top: 0.4rem; }
+  .checkout-lede { margin-top: var(--space-s); max-width: 60ch; }
+  .checkout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--space-m); align-items: start; margin-top: var(--space-l); }
+  .checkout-main { display: grid; gap: var(--space-m); min-width: 0; }
+  .checkout-side { position: sticky; top: 5.5rem; min-width: 0; }
+  .co-block { margin: 0; min-width: 0; padding: var(--space-m); background: var(--surface); border: 1px solid var(--c-border-soft); border-radius: var(--radius-l); box-shadow: var(--shadow-s); }
+  fieldset.co-block legend { padding: 0 0.4rem; margin-left: -0.4rem; }
+  .co-h { display: flex; align-items: center; gap: 0.6rem; margin: 0 0 var(--space-xs); font-size: var(--step-2); }
+  .co-step { display: inline-grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--green-700); color: #fff; font-size: 0.8rem; font-weight: 700; }
+  .co-note, .co-hint, .co-links { margin: 0; font-size: 0.9rem; line-height: 1.55; color: var(--c-text-soft); }
+  .co-note { margin-bottom: var(--space-s); }
+  .checkout .field-grid { display: grid; gap: var(--space-s); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .checkout .field { margin: 0; display: grid; gap: 0.3rem; }
+  .checkout .field-wide { grid-column: 1 / -1; }
+  .checkout .field label { font-weight: 600; font-size: 0.92rem; }
+  .checkout .req { color: var(--danger-700); }
+  .checkout .field input[type='text'], .checkout .field input[type='email'], .checkout .field input[type='tel'], .checkout .field textarea, .checkout .field select, .checkout .field input[type='file'] {
+    width: 100%; font-size: 16px; padding: 0.7rem 0.8rem; min-height: 48px; background: var(--surface); border: 1px solid var(--c-border); border-radius: var(--radius-m); color: var(--ink-900);
+  }
+  .checkout .field select { appearance: none; padding-right: 2.2rem; background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath fill='%231f4415' d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 0.8rem center / 12px; }
+  .checkout .field input:focus-visible, .checkout .field textarea:focus-visible, .checkout .field select:focus-visible { border-color: var(--green-600); }
+  .checkout .field [aria-invalid='true'] { border-color: var(--danger-700); }
+  .checkout .field input[type='file'] { padding: 0.55rem 0.6rem; }
+  .checkout .help { font-size: var(--step--1); color: var(--c-text-muted); }
+  .checkout .err { font-size: var(--step--1); font-weight: 600; color: var(--danger-700); }
+  .checkout .err:empty { display: none; }
+  .checkout .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .pay-choice { display: grid; gap: 0.6rem; }
+  .pay-choice label { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.75rem; align-items: start; padding: 0.85rem 1rem; border: 1px solid var(--c-border); border-radius: var(--radius-m); background: var(--surface); cursor: pointer; }
+  .pay-choice label:has(input:checked) { border-color: var(--green-600); background: var(--green-050); }
+  .pay-choice input { width: 18px; height: 18px; margin-top: 0.2rem; accent-color: var(--green-700); }
+  .pay-choice strong { display: block; font-size: 0.95rem; }
+  .pay-choice small { display: block; font-size: 0.86rem; line-height: 1.45; color: var(--c-text-soft); margin-top: 0.15rem; }
+  .olines, .osum { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+  .olines td { padding: 0.7rem 0; border-bottom: 1px solid var(--c-border-soft); vertical-align: top; }
+  .olines a { font-weight: 600; color: var(--green-800); }
+  .olines .r, .osum .r { text-align: right; white-space: nowrap; padding-left: 0.8rem; }
+  .osum .osum-note { white-space: normal; font-size: 0.86rem; color: var(--c-text-soft); }
+  .olines-unit { display: block; font-size: 0.8rem; color: var(--c-text-muted); }
+  .olines-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.8rem; margin-top: 0.5rem; }
+  .olines-ctl select { font-size: 16px; padding: 0.45rem 2rem 0.45rem 0.6rem; border: 1px solid var(--c-border); border-radius: var(--radius-s); background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath fill='%231f4415' d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 0.6rem center / 12px; appearance: none; max-width: 100%; }
+  .olines-rm { background: none; border: 0; padding: 0; color: var(--danger-700); font-size: 0.82rem; text-decoration: underline; cursor: pointer; }
+  .olines-empty { color: var(--c-text-muted); }
+  .osum { margin-top: 0.4rem; }
+  .osum td, .osum th { padding: 0.55rem 0; text-align: left; font-weight: 400; vertical-align: top; }
+  .osum tr:last-child th, .osum tr:last-child td { border-top: 2px solid var(--green-800); font-weight: 800; font-size: var(--step-2); padding-top: 0.7rem; }
+  .co-hint { margin-top: 0.8rem; }
+  .co-summary .form-status { margin-top: var(--space-s); padding: 0.75rem 1rem; border-radius: var(--radius-m); font-weight: 600; display: none; }
+  .co-summary .form-status[data-state='error'] { display: block; background: var(--danger-050); color: var(--danger-700); }
+  .co-summary .form-status[data-state='sending'] { display: block; background: var(--green-050); color: var(--green-800); }
+  .co-place { width: 100%; margin-top: var(--space-s); }
+  .co-links { margin-top: var(--space-s); }
+  @media (max-width: 900px) { .checkout { grid-template-columns: minmax(0, 1fr); } .checkout-side { position: static; } }
+  @media (max-width: 640px) { .checkout .field-grid { grid-template-columns: minmax(0, 1fr); } .co-block { padding: var(--space-s); } }
+</style>

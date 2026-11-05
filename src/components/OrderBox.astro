@@ -1,0 +1,155 @@
+---
+/**
+ * Product-page order box. Shows only "Starting from £0.30 per sleeve" (never a
+ * pack total; the real bill is on /checkout/). "Add to order" keeps the line
+ * in localStorage (public/scripts/order.js) and opens /checkout/; without
+ * JavaScript the form still GETs /checkout/?add=<slug>&qty=<n>, which the
+ * checkout reads the same way. The price is the same constant the Product
+ * Offer reads, so the page and the listing cannot disagree.
+ */
+import FormSeals from './FormSeals.astro';
+import { UNIT_PRICE, UNIT_PRICE_TEXT, PACK_QTY, MAX_QTY, QUANTITIES, PAYMENT_LINE } from '~/config/order';
+
+interface Props {
+  slug: string;
+  name: string;
+  /** "sleeve", "tray", "box", "cup" or "unit", from the product's category. */
+  unit: string;
+}
+const { slug, name, unit } = Astro.props;
+const plural = `${unit}s`;
+const formId = `order-${slug}`;
+---
+
+<div class="order-box" id="order">
+  <p class="order-title" id={`${formId}-heading`}>Order {name.toLowerCase()}</p>
+  <p class="order-from"><strong>Starting from {UNIT_PRICE_TEXT} per {unit}</strong></p>
+  <p class="order-note">
+    {`Printed with your artwork on a die cut to your product. Order in runs of ${PACK_QTY}, up to ${MAX_QTY.toLocaleString('en-GB')} per line online. Delivered on national carriers to any UK address.`}
+  </p>
+  <form
+    method="get"
+    action="/checkout/"
+    data-order-box
+    data-slug={slug}
+    data-unit={UNIT_PRICE}
+    aria-labelledby={`${formId}-heading`}
+  >
+    <input type="hidden" name="add" value={slug} />
+    <p class="field">
+      <label for={`${formId}-qty`}>Quantity <span class="req" aria-hidden="true">*</span></label>
+      <select id={`${formId}-qty`} name="qty" required data-order-qty>
+        {QUANTITIES.map((q) => (
+          <option value={q} selected={q === 500}>
+            {q.toLocaleString('en-GB')} {plural}
+          </option>
+        ))}
+      </select>
+    </p>
+    <button type="submit" class="btn btn-primary order-add" data-order-add>Add to order</button>
+    <p class="order-hint">Add your delivery address on the next page. No payment is taken online.</p>
+    <ol class="order-steps">
+      <li>{`Add the ${plural} you need, then check out with your UK delivery address.`}</li>
+      <li>We issue a digital proof on the die line. Nothing prints before you approve it.</li>
+      <li>{PAYMENT_LINE}</li>
+      <li>The lead time and carriage for your job are confirmed with the proof, then production and dispatch on national carriers.</li>
+    </ol>
+    <FormSeals compact />
+    <p class="order-links">
+      How delivery dates are given is in our <a href="/delivery-information/">delivery information</a>, and print
+      or cutting defects are put right under our <a href="/returns-and-refunds/">returns and refunds</a> terms.
+      {`More than ${MAX_QTY.toLocaleString('en-GB')} ${plural}, or a size we have not listed?`}{' '}
+      <a href="/request-a-quote/">Send a quote request</a>.
+    </p>
+  </form>
+</div>
+
+<script src="/scripts/order.js" defer is:inline></script>
+
+<style>
+  .order-box {
+    display: grid;
+    gap: 0.6rem;
+    margin-top: var(--space-m);
+    padding: var(--space-m);
+    background: var(--surface);
+    border: 1.5px solid var(--green-600);
+    border-radius: var(--radius-l);
+    box-shadow: var(--shadow-s);
+  }
+
+  .order-title {
+    margin: 0;
+    font-size: var(--step-1);
+    font-weight: 700;
+    color: var(--ink-900);
+  }
+
+  .order-from {
+    margin: 0;
+    font-size: var(--step-1);
+    color: var(--green-800);
+  }
+
+  .order-from strong {
+    font-weight: 800;
+  }
+
+  .order-note,
+  .order-hint,
+  .order-links {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--c-text-soft);
+  }
+
+  .field {
+    margin: 0 0 var(--space-s);
+    display: grid;
+    gap: 0.3rem;
+  }
+
+  .field label {
+    font-weight: 600;
+    font-size: 0.92rem;
+  }
+
+  .field select {
+    width: 100%;
+    font-size: 16px;
+    padding: 0.7rem 2.2rem 0.7rem 0.8rem;
+    min-height: 48px;
+    background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath fill='%231f4415' d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 0.8rem center / 12px;
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-m);
+    color: var(--ink-900);
+    appearance: none;
+  }
+
+  .field select:focus-visible {
+    border-color: var(--green-600);
+  }
+
+  .order-add {
+    width: 100%;
+  }
+
+  .order-hint {
+    margin-top: 0.6rem;
+  }
+
+  .order-steps {
+    margin: 0.6rem 0 0;
+    padding-left: 1.2rem;
+    display: grid;
+    gap: 0.3rem;
+    font-size: 0.86rem;
+    line-height: 1.5;
+    color: var(--c-text-soft);
+  }
+
+  .order-links {
+    margin-top: 0.8rem;
+  }
+</style>

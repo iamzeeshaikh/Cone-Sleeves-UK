@@ -21,6 +21,8 @@ export const STATIC_PAGE_PATHS: string[] = [
   '/cookie-policy/',
   '/terms-and-conditions/',
   '/thank-you/',
+  '/checkout/',
+  '/order-confirmed/',
 ];
 
 /** Routes that must never be indexed or appear in the sitemap. */

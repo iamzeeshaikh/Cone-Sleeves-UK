@@ -2,6 +2,7 @@
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import Breadcrumbs from '~/components/Breadcrumbs.astro';
 import Faqs from '~/components/Faqs.astro';
+import FormSeals from '~/components/FormSeals.astro';
 import { CONTACT, TEL_HREF, SITE } from '~/config/site';
 import { PAGE_FAQS } from '~/data/page-faqs';
 import * as schema from '~/lib/schema';
@@ -422,6 +423,7 @@ const previewColours = [
         </div>
 
         <p class="form-status" role="status" aria-live="polite" data-status></p>
+        <FormSeals compact />
       </fieldset>
     </form>
 

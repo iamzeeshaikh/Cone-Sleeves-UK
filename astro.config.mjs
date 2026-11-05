@@ -59,6 +59,8 @@ function buildRedirects() {
  */
 export const NOINDEX_PATHS = [
   '/thank-you/',
+  '/checkout/',
+  '/order-confirmed/',
   '/quote-sent/',
   '/search/',
   '/404/',

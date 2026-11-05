@@ -210,6 +210,8 @@ const FAQ_EXEMPT_PATHS = new Set([
   '/privacy-policy/',
   '/cookie-policy/',
   '/terms-and-conditions/',
+  '/checkout/',
+  '/order-confirmed/',
   '/faqs/', // the page is itself a FAQ list, written in the route
   '/', // homepage renders the merged cone sleeve category's FAQs
   ...NOINDEX_PATHS,

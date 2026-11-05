@@ -90,7 +90,7 @@ export const PAGE_REDIRECTS: Record<string, string> = {
   '/thank-you/': '/thank-you/',
   // WooCommerce transactional pages have no equivalent on a quote-led site.
   '/cart/': '/request-a-quote/',
-  '/checkout/': '/request-a-quote/',
+  // '/checkout/' is a real page again since 2026-11-05 (online buy flow), so it is no longer redirected.
   '/my-account/': '/contact/',
   '/shop/': '/products/',
 };

@@ -1,0 +1,164 @@
+---
+/**
+ * Landing page after /api/order/ accepts an order. The order number and the
+ * chosen payment method arrive in the query string; the office and the buyer
+ * both already have the email. Noindex and absent from the sitemap.
+ */
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import { CONTACT, TEL_HREF } from '~/config/site';
+import { PAYMENT_METHODS } from '~/config/order';
+
+const path = '/order-confirmed/';
+const pay = Object.fromEntries(PAYMENT_METHODS.map((m) => [m.id, m.detail]));
+---
+
+<BaseLayout
+  title="Order received | Cone Sleeves UK"
+  description="Your custom printed packaging order has reached Cone Sleeves UK. We issue a digital proof before anything is printed, then invoice you once you approve it."
+  path={path}
+  noindex
+  whatsappContext="an order I have just placed"
+>
+  <section class="confirmed">
+    <div class="wrap-narrow">
+      <div class="confirmed-mark" aria-hidden="true">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+          <path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+      <h1>Thank You, Your Order Is In</h1>
+      <p class="lede">
+        Your order is with our production team and a copy is on its way to your inbox. Keep the
+        order number below for any question about it.
+      </p>
+      <p class="order-ref" data-ref hidden>
+        <span class="order-ref-label">Your order number</span>
+        <strong class="order-ref-value" data-ref-value></strong>
+      </p>
+
+      <h2>What Happens Next</h2>
+      <ol class="next-steps">
+        <li>
+          <b>We check the artwork and issue a digital proof on the die line</b>
+          <span>If a file or a measurement is missing we ask for it first. Nothing prints before you approve the proof.</span>
+        </li>
+        <li>
+          <b>You approve the proof, or ask for changes</b>
+          <span>The lead time and carriage for your job are confirmed with it.</span>
+        </li>
+        <li>
+          <b>Payment</b>
+          <span data-pay>{pay.paypal}</span>
+        </li>
+        <li>
+          <b>Production and delivery</b>
+          <span>
+            Finished goods are dispatched on national carriers to your UK address. How delivery dates are
+            given is in our <a href="/delivery-information/">delivery information</a>.
+          </span>
+        </li>
+      </ol>
+
+      <p>
+        Questions? Call <a href={TEL_HREF}>{CONTACT.phoneDisplay}</a> or email
+        <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> and quote your order number.
+      </p>
+
+      <div class="btn-row">
+        <a class="btn btn-primary" href="/products/">Browse all products</a>
+        <a class="btn btn-outline" href="/artwork-guidelines/">Artwork guidelines</a>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline define:vars={{ pay }}>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var ref = params.get('ref');
+      var method = params.get('pay');
+      if (ref && /^[A-Z0-9-]{6,32}$/.test(ref)) {
+        var holder = document.querySelector('[data-ref]');
+        holder.querySelector('[data-ref-value]').textContent = ref;
+        holder.hidden = false;
+      }
+      if (method && pay[method]) document.querySelector('[data-pay]').textContent = pay[method];
+      try { localStorage.removeItem('csuk-cart'); } catch (error) { /* ignore */ }
+    })();
+  </script>
+</BaseLayout>
+
+<style>
+  .confirmed {
+    padding-block: var(--space-2xl) var(--space-3xl);
+  }
+
+  .confirmed-mark {
+    display: grid;
+    place-items: center;
+    width: 66px;
+    height: 66px;
+    border-radius: 50%;
+    background: var(--green-050);
+    color: var(--green-700);
+    margin-bottom: var(--space-m);
+  }
+
+  .confirmed h1 {
+    margin-bottom: var(--space-s);
+  }
+
+  .order-ref {
+    display: grid;
+    gap: 0.4rem;
+    margin-top: var(--space-m);
+  }
+
+  .order-ref-label {
+    font-size: var(--step--1);
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--c-text-muted);
+  }
+
+  .order-ref-value {
+    display: inline-block;
+    justify-self: start;
+    font-size: var(--step-3);
+    letter-spacing: 0.04em;
+    padding: 0.55rem 1.1rem;
+    border: 2px solid var(--green-600);
+    border-radius: var(--radius-m);
+    background: var(--surface);
+    color: var(--green-900);
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .confirmed h2 {
+    margin-top: var(--space-xl);
+    font-size: var(--step-2);
+  }
+
+  .next-steps {
+    margin-top: var(--space-s);
+    padding-left: 1.3rem;
+    display: grid;
+    gap: 0.7rem;
+    color: var(--c-text-soft);
+  }
+
+  .next-steps b {
+    display: block;
+    color: var(--ink-900);
+  }
+
+  .confirmed > div > p:last-of-type {
+    margin-top: var(--space-m);
+    color: var(--c-text-soft);
+  }
+
+  .btn-row {
+    margin-top: var(--space-l);
+  }
+</style>

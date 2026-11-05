@@ -6,13 +6,14 @@ import Sections from '~/components/Sections.astro';
 import Faqs from '~/components/Faqs.astro';
 import QuoteForm from '~/components/QuoteForm.astro';
 import DesignPanel from '~/components/DesignPanel.astro';
+import OrderBox from '~/components/OrderBox.astro';
 import ProductCard from '~/components/ProductCard.astro';
 import type { Product } from '~/data/types';
 import { relatedProducts } from '~/data/products';
 import { categoryBySlug, subcategoriesOf, categoryPath } from '~/data/categories';
 import { productImages } from '~/lib/images';
 import { legacyRating } from '~/lib/schema';
-import { whatsappHref, CONTACT, TEL_HREF, fromPriceLine } from '~/config/site';
+import { whatsappHref, CONTACT, TEL_HREF, fromPriceLine, priceUnit } from '~/config/site';
 import * as schema from '~/lib/schema';
 
 interface Props {
@@ -133,9 +134,12 @@ const ordering = orderingByCategory[product.category] ?? orderingByCategory['con
         <span>
           Indicative starting price, excluding VAT and delivery. Your unit cost moves
           with quantity, board, colour count and finish, and the figure that binds is the
-          one written on your quotation.
+          one on your quotation.
         </span>
       </p>
+
+      {/* Order box: Add to order → /checkout/. Same price constant as the Offer above. */}
+      <OrderBox slug={product.slug} name={product.name} unit={priceUnit(product.category)} />
 
       <div class="btn-row product-cta">
         <a class="btn btn-primary" href="#quote">Get a quote</a>
@@ -146,7 +150,7 @@ const ordering = orderingByCategory[product.category] ?? orderingByCategory['con
 
       <ul class="product-assurances">
         <li>Cut to your own product, not a stock size</li>
-        <li>Board, print and finish confirmed in writing</li>
+        <li>Board, print and finish confirmed on your quote</li>
         <li>Delivered across the UK on national carriers</li>
       </ul>
     </div>
@@ -175,7 +179,7 @@ const ordering = orderingByCategory[product.category] ?? orderingByCategory['con
       <div class="ordering-grid">
         <div>
           <h3>Getting a Quote</h3>
-          <p>{ordering.lead} We reply with a written specification, the minimum order quantity and the lead time for your job.</p>
+          <p>{ordering.lead} We reply with the specification, the minimum order quantity and the lead time for your job.</p>
         </div>
         <div>
           <h3>Artwork</h3>

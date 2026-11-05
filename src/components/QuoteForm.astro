@@ -1,5 +1,6 @@
 ---
 import { CONTACT } from '~/config/site';
+import FormSeals from './FormSeals.astro';
 
 interface Props {
   /** Pre-fills and locks the product field on a product page. */
@@ -19,7 +20,7 @@ const {
   productName,
   requirementHint,
   heading = 'Get a Quote',
-  intro = 'Tell us what you need and we will come back with a written specification, minimum quantity and lead time.',
+  intro = 'Tell us what you need and we will come back with the specification, minimum quantity and lead time.',
   variant = 'card',
   source,
   id = 'quote',
@@ -184,6 +185,7 @@ const formId = `qf-${id}`;
     </div>
 
     <p class="form-status" role="status" aria-live="polite" data-status></p>
+    <FormSeals />
   </form>
 </section>
 
