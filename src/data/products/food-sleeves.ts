@@ -2111,7 +2111,7 @@ export const FOOD_SLEEVES: Product[] = [
             body: 'The first day of the promotion, not the day stock arrives. Everything else is scheduled against it.',
           },
           {
-            title: 'Confirm the Lead Time in Writing',
+            title: 'Confirm the Lead Time by Email',
             body: 'Lead times shift with press workload, and the Christmas period is the busiest. We confirm yours on the quote.',
           },
           {

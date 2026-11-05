@@ -360,7 +360,7 @@ export const FUNDAMENTALS: BlogPost[] = [
       },
       {
         q: 'How do we compare two quotes?',
-        a: 'Against an identical written specification. Board weight, lining and finish move independently, so a cheaper quote often differs in one.',
+        a: 'Against an identical specification. Board weight, lining and finish move independently, so a cheaper quote often differs in one.',
       },
       {
         q: 'Does board weight change the carriage cost?',

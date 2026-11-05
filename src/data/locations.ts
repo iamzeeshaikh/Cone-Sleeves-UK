@@ -166,7 +166,7 @@ export const LOCATIONS: LocationPage[] = [
         heading: 'Delivery and Lead Times',
         body: [
           'Stock is dispatched on national carriers to your Manchester address. We do not operate local vehicles and do not offer timed delivery, so treat any date as a carrier estimate.',
-          'Lead time is set by the print method and the press schedule rather than by distance, and we confirm it in writing on the quote.',
+          'Lead time is set by the print method and the press schedule rather than by distance, and we confirm it on the quote.',
         ],
       },
     ],
@@ -265,7 +265,7 @@ export const LOCATIONS: LocationPage[] = [
         heading: 'Planning Around Event Dates',
         body: [
           'A caterer working an NEC show knows the date months ahead and needs stock in hand before it, not on it.',
-          'Tell us the date at enquiry rather than the quantity alone. We schedule backwards from it and confirm the production lead time in writing.',
+          'Tell us the date at enquiry rather than the quantity alone. We schedule backwards from it and confirm the production lead time by email.',
         ],
       },
       {
@@ -654,12 +654,12 @@ export const LOCATIONS: LocationPage[] = [
           'Zero-waste and refill shops needing packaging that matches their proposition.',
         ],
         outro:
-          'Several of these will want to see the specification in writing rather than take an assurance, which is a reasonable request.',
+          'Several of these will want to see the full specification rather than take an assurance, which is a reasonable request.',
       },
       {
         kind: 'callout',
         heading: 'What We Will and Will Not Claim',
-        body: 'We confirm board grade, lining and finish in writing on your quote so you can verify it independently. We do not publish blanket recyclability or compostability claims, because whether a given item is actually recycled depends on collection arrangements we do not control.',
+        body: 'We confirm board grade, lining and finish on your quote so you can verify it independently. We do not publish blanket recyclability or compostability claims, because whether a given item is actually recycled depends on collection arrangements we do not control.',
         pending: true,
       },
     ],
@@ -677,7 +677,7 @@ export const LOCATIONS: LocationPage[] = [
         a: 'We supply unlaminated sleeves on uncoated board, which is the specification most likely to be accepted in an ordinary paper stream.',
       },
       {
-        q: 'Will you put the specification in writing?',
+        q: 'Will you confirm the specification by email?',
         a: 'Yes, board grade, lining and finish, so you can verify it independently rather than relying on an assurance.',
       },
       {
@@ -702,7 +702,7 @@ export const LOCATIONS: LocationPage[] = [
       },
       {
         q: 'Do you supply Gloucester Road independents?',
-        a: 'Yes, and that trade asks more searching questions about materials than most, which is why we put specifications in writing.',
+        a: 'Yes, and that trade asks more searching questions about materials than most, which is why we confirm every specification by email.',
       },
     ],
     recommended: [
@@ -842,7 +842,7 @@ export const LOCATIONS: LocationPage[] = [
             body: 'Every trader in the city is ordering for the same three weeks. Press capacity and carrier schedules both tighten.',
           },
           {
-            title: 'Confirm the Lead Time in Writing',
+            title: 'Confirm the Lead Time by Email',
             body: 'We put the production lead time on your quote, and Scottish transit typically adds a day over English mainland delivery.',
           },
           {
@@ -1444,7 +1444,7 @@ export const LOCATIONS: LocationPage[] = [
         heading: 'Large One-Off Orders Need Earlier Planning',
         body: [
           'A wedding caterer supplying several hundred guests may need more packaging for one event than a café uses in a quarter, and it has to arrive before a fixed date.',
-          'Send the date with the quantity. We schedule production backwards from it and confirm the lead time in writing rather than quoting a general figure.',
+          'Send the date with the quantity. We schedule production backwards from it and confirm the lead time by email rather than quoting a general figure.',
         ],
         link: {
           href: '/custom-dessert-sleeves/',

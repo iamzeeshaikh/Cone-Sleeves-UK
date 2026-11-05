@@ -35,7 +35,7 @@ export const FOOD_TRAYS: Product[] = [
           ['Supply', 'Flat-packed or pre-formed'],
           ['Print', 'Rim and base edges; the centre is covered by food'],
         ],
-        note: 'Board grammages and forming options are confirmed on the written quote.',
+        note: 'Board grammages and forming options are confirmed on the quote.',
       },
       {
         kind: 'bullets',

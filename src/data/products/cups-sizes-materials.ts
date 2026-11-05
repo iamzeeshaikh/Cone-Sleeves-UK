@@ -1322,7 +1322,7 @@ export const CUP_MATERIALS: Product[] = [
       {
         kind: 'callout',
         heading: 'Temperature Limits Confirmed per Specification',
-        body: 'Heat tolerance varies between parchment grades, and publishing a single temperature figure would be misleading. Tell us the temperature and duration your application involves and we will confirm a suitable grade in writing.',
+        body: 'Heat tolerance varies between parchment grades, and publishing a single temperature figure would be misleading. Tell us the temperature and duration your application involves and we will confirm a suitable grade by email.',
         pending: true,
       },
     ],
@@ -1452,7 +1452,7 @@ export const CUP_MATERIALS: Product[] = [
       },
       {
         q: 'Can you supply certification?',
-        a: 'What is available depends on the specific stock and what is in supply when your job runs. We confirm it in writing per quote.',
+        a: 'What is available depends on the specific stock and what is in supply when your job runs. We confirm it by email with each quote.',
       },
       {
         q: 'Is a recyclable cup more expensive?',
@@ -1467,7 +1467,7 @@ export const CUP_MATERIALS: Product[] = [
         a: 'No. A brown or green cup says nothing about disposal, and customers frequently read it as if it does.',
       },
       {
-        q: 'Will you put the material specification in writing?',
+        q: 'Will you confirm the material specification by email?',
         a: 'Yes, board grade and lining, so you can check it against your own collection before making any claim on the pack.',
       },
     ],
@@ -1519,7 +1519,7 @@ export const CUP_MATERIALS: Product[] = [
       {
         kind: 'callout',
         heading: 'Availability and Certification Confirmed per Order',
-        body: 'Which alternative linings and recycled-content boards are available depends on the run size, the cup size and what is in supply. We confirm the specific options for your job in writing rather than listing claims here.',
+        body: 'Which alternative linings and recycled-content boards are available depends on the run size, the cup size and what is in supply. We confirm the specific options for your job by email rather than listing claims here.',
         pending: true,
       },
     ],

@@ -183,7 +183,7 @@ export const PAGE_FAQS: Record<string, Faq[]> = {
     },
     {
       q: 'How is a job actually specified?',
-      a: 'From the product you already serve. Send a cone, a cup or a photograph with a ruler beside it, and the die is cut to that. Board, lining, print method and finish are then confirmed in writing before anything runs.',
+      a: 'From the product you already serve. Send a cone, a cup or a photograph with a ruler beside it, and the die is cut to that. Board, lining, print method and finish are then confirmed by email before anything runs.',
     },
     {
       q: 'What happens after we approve a proof?',
@@ -210,7 +210,7 @@ export const PAGE_FAQS: Record<string, Faq[]> = {
     },
     {
       q: 'Do you take orders over the phone?',
-      a: 'A conversation is often the fastest way to reach a specification, but the order itself is confirmed in writing. That protects both sides, since a bespoke job is made to exactly what was agreed and nothing else.',
+      a: 'A conversation is often the fastest way to reach a specification, but the order itself is confirmed by email. That protects both sides, since a bespoke job is made to exactly what was agreed and nothing else.',
     },
     {
       q: 'How large a file can we send by email?',
@@ -230,14 +230,14 @@ export const PAGE_FAQS: Record<string, Faq[]> = {
     },
     {
       q: 'What if we already have a specification from another supplier?',
-      a: 'Send it. A written specification is the most useful thing you can provide, and it lets a like-for-like comparison be made instead of two quotations describing slightly different products.',
+      a: 'Send it. A full specification is the most useful thing you can provide, and it lets a like-for-like comparison be made instead of two quotations describing slightly different products.',
     },
   ],
 
   '/request-a-quote/': [
     {
       q: 'What happens after we submit this form?',
-      a: 'It reaches us by email with any attachment intact. We read the requirement, come back with sizing questions if the product is not clear, and then issue a written specification with the board, print, finish and quantity.',
+      a: 'It reaches us by email with any attachment intact. We read the requirement, come back with sizing questions if the product is not clear, and then send a full specification with the board, print, finish and quantity.',
     },
     {
       q: 'Do we have to know the size before asking?',
@@ -265,7 +265,7 @@ export const PAGE_FAQS: Record<string, Faq[]> = {
     },
     {
       q: 'Does submitting this commit us to anything?',
-      a: 'Nothing at all. A quotation is a document you can read and ignore. Production starts only once you confirm an order against a specification in writing.',
+      a: 'Nothing at all. A quotation is a document you can read and ignore. Production starts only once you confirm an order against a specification confirmed by email.',
     },
     {
       q: 'Why is a consent checkbox required?',
@@ -288,7 +288,7 @@ export const PAGE_FAQS: Record<string, Faq[]> = {
     },
     {
       q: 'Can we save what we build here?',
-      a: 'Take a screenshot and attach it to your enquiry. This page is a sketchpad rather than a store, and the details that actually matter — size, board, colour count — are settled in the written specification.',
+      a: 'Take a screenshot and attach it to your enquiry. This page is a sketchpad rather than a store, and the details that actually matter — size, board, colour count — are settled in the full specification.',
     },
     {
       q: 'Does the design here get sent to press?',

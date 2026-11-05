@@ -1337,7 +1337,7 @@ export const PAPER_BAGS: Product[] = [
             body: 'Halloween stock sells through most of October. Being ready on the 31st is being three weeks late.',
           },
           {
-            title: 'Confirm the Lead Time in Writing',
+            title: 'Confirm the Lead Time by Email',
             body: 'Seasonal print schedules fill up. We confirm your lead time on the quote rather than quoting a general figure.',
           },
           {

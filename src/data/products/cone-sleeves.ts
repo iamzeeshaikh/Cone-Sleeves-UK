@@ -42,7 +42,7 @@ export const CONE_SLEEVES: Product[] = [
           ['Sizing', 'From a sample cone or from measured diameter and slant height'],
         ],
         note:
-          'Minimum quantity, lead time and unit price depend on board, print method and run length, and are confirmed in writing on your quote.',
+          'Minimum quantity, lead time and unit price depend on board, print method and run length, and are confirmed on your quote.',
       },
       {
         kind: 'bullets',
@@ -1402,7 +1402,7 @@ export const CONE_SLEEVES: Product[] = [
       {
         kind: 'callout',
         heading: 'Certification and Recycled Content Are Confirmed per Order',
-        body: 'Board grades, recycled content percentages and any certification available for a given stock are confirmed in writing on your quote. We do not publish a general claim here, because the answer depends on the specific board a job runs on.',
+        body: 'Board grades, recycled content percentages and any certification available for a given stock are confirmed by email with your quote. We do not publish a general claim here, because the answer depends on the specific board a job runs on.',
         pending: true,
       },
     ],
@@ -1425,7 +1425,7 @@ export const CONE_SLEEVES: Product[] = [
       },
       {
         q: 'Can you supply certified board?',
-        a: 'Which certifications are available depends on the specific stock and what is in supply when your job runs. We confirm that in writing on your quote rather than claiming it generally.',
+        a: 'Which certifications are available depends on the specific stock and what is in supply when your job runs. We confirm that by email with your quote rather than claiming it generally.',
       },
       {
         q: 'What percentage recycled content can we get?',
@@ -2132,7 +2132,7 @@ export const CONE_SLEEVES: Product[] = [
     faqs: [
       {
         q: 'Do we own the die once it is made?',
-        a: 'Ownership, storage and reuse terms are set out on your quote. It is a fair question to ask before committing, and we would rather put it in writing than leave it assumed.',
+        a: 'Ownership, storage and reuse terms are set out on your quote. It is a fair question to ask before committing, and we would rather confirm it by email than leave it assumed.',
       },
       {
         q: 'Can a window be cut without adding film behind it?',
@@ -2168,7 +2168,7 @@ export const CONE_SLEEVES: Product[] = [
       },
       {
         q: 'What happens to the die between orders?',
-        a: 'Storage and reuse terms are set out on your quote. It is a fair question to ask before committing, and we would rather put it in writing than leave it assumed.',
+        a: 'Storage and reuse terms are set out on your quote. It is a fair question to ask before committing, and we would rather confirm it by email than leave it assumed.',
       },
     ],
     related: [

@@ -213,16 +213,16 @@ export const PRACTICE: BlogPost[] = [
         kind: 'bullets',
         heading: 'Questions Worth Putting to Any Packaging Supplier',
         intro:
-          'These are reasonable to ask and straightforward for a supplier to answer in writing:',
+          'These are reasonable to ask and straightforward for a supplier to answer by email:',
         items: [
           'Is the board grade specified for direct food contact, and which grade is it?',
           'Is the ink system specified for the type of contact my product involves?',
           'Does any lamination, coating or adhesive also come into contact with food?',
           'What temperature range is this specification suitable for?',
-          'Can you confirm all of this in writing on the quote, rather than verbally?',
+          'Can you confirm all of this on the quote, rather than verbally?',
         ],
         outro:
-          'A supplier that cannot answer these in writing is not necessarily supplying something unsuitable, but you have no record either way, and the record is what matters if you are ever asked.',
+          'A supplier that cannot answer these by email is not necessarily supplying something unsuitable, but you have no record either way, and the record is what matters if you are ever asked.',
       },
       {
         kind: 'prose',
@@ -254,7 +254,7 @@ export const PRACTICE: BlogPost[] = [
           'If an environmental health officer asks about your packaging, this is what makes the conversation short.',
         steps: [
           {
-            title: 'Get the Specification in Writing at Order Stage',
+            title: 'Get the Specification Confirmed at Order Stage',
             body: 'Board grade, lining, ink system and any coating, on the quote or the order confirmation.',
           },
           {
@@ -274,7 +274,7 @@ export const PRACTICE: BlogPost[] = [
       {
         kind: 'callout',
         heading: 'What We Confirm and What We Do Not',
-        body: 'We confirm the board grade, lining, ink system and finish for every item we quote, in writing, so you can hold that record. We do not publish blanket food-safety assurances on this website, because suitability depends on your product, its temperature and how long it is in contact — none of which we know until you tell us.',
+        body: 'We confirm the board grade, lining, ink system and finish for every item we quote, by email, so you can hold that record. We do not publish blanket food-safety assurances on this website, because suitability depends on your product, its temperature and how long it is in contact — none of which we know until you tell us.',
         pending: true,
       },
       {
@@ -295,7 +295,7 @@ export const PRACTICE: BlogPost[] = [
         kind: 'prose',
         heading: 'A Short Summary',
         body: [
-          'Establish whether food touches the packaging directly and at what temperature. Ask for the board, lining and ink system in writing. File the answer with your supplier records and revisit it whenever the product or the packaging changes.',
+          'Establish whether food touches the packaging directly and at what temperature. Ask for the board, lining and ink system to be confirmed by email. File the answer with your supplier records and revisit it whenever the product or the packaging changes.',
           'None of that is onerous, and it turns a subject that sounds intimidating into four lines on a quote.',
         ],
       },
@@ -318,7 +318,7 @@ export const PRACTICE: BlogPost[] = [
     faqs: [
       {
         q: 'Are printed cone sleeves safe for direct contact with ice cream?',
-        a: 'When both the board grade and the ink system are specified for direct food contact, yes. That is a specification decision rather than something to assume, so ask for it in writing and keep the record.',
+        a: 'When both the board grade and the ink system are specified for direct food contact, yes. That is a specification decision rather than something to assume, so ask for it by email and keep the record.',
       },
       {
         q: 'Does printing on the outside matter if food only touches the inside?',
@@ -326,11 +326,11 @@ export const PRACTICE: BlogPost[] = [
       },
       {
         q: 'Do we need documentation for environmental health?',
-        a: 'Having the specification in writing makes any such conversation considerably shorter. What you need to hold depends on your own food safety management system, which is a question for whoever manages it.',
+        a: 'Having the specification confirmed by email makes any such conversation considerably shorter. What you need to hold depends on your own food safety management system, which is a question for whoever manages it.',
       },
       {
         q: 'Do you provide documentation?',
-        a: 'We confirm the board grade, lining, ink system and finish in writing on your quote, which is the record worth filing.',
+        a: 'We confirm the board grade, lining, ink system and finish on your quote, which is the record worth filing.',
       },
       {
         q: 'Does the ink matter if food only touches the board?',
@@ -464,7 +464,7 @@ export const PRACTICE: BlogPost[] = [
         body: [
           'Customers increasingly ask, and vague answers land badly. A specific, modest claim is far more credible than a broad one.',
           '"Our sleeves are unlaminated board and go in the paper recycling" is checkable and true. "Our packaging is eco-friendly" is neither.',
-          'If you are not sure what is true of yours, ask your supplier for the specification in writing. It is a reasonable request and it turns an awkward question into an easy one.',
+          'If you are not sure what is true of yours, ask your supplier to confirm the specification by email. It is a reasonable request and it turns an awkward question into an easy one.',
         ],
       },
       {

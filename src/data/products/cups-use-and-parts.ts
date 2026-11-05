@@ -2466,7 +2466,7 @@ export const CUPS_BY_USE: Product[] = [
             body: 'Stock has to reach every site and get to the front of the cupboard before the switch.',
           },
           {
-            title: 'Confirm the Print Lead Time in Writing',
+            title: 'Confirm the Print Lead Time by Email',
             body: 'Lead times lengthen sharply in autumn. We confirm yours on the quote rather than quoting a general figure.',
           },
           {

@@ -52,7 +52,7 @@ export const PRINTED_PAPERS: Product[] = [
           ['Ink', 'Specified for direct food contact'],
           ['Supply', 'Flat sheets or reams; interleaved options available'],
         ],
-        note: 'Paper weights and ink systems are confirmed in writing per enquiry.',
+        note: 'Paper weights and ink systems are confirmed by email per enquiry.',
       },
     ],
     faqs: [
@@ -391,7 +391,7 @@ export const PRINTED_PAPERS: Product[] = [
       {
         kind: 'callout',
         heading: 'Temperature and Holding Time Confirmed per Specification',
-        body: 'Heat tolerance varies between paper grades, and a single published figure would be misleading. Tell us the temperature and how long the paper is held at it, and we will confirm a suitable grade in writing on your quote.',
+        body: 'Heat tolerance varies between paper grades, and a single published figure would be misleading. Tell us the temperature and how long the paper is held at it, and we will confirm a suitable grade on your quote.',
         pending: true,
       },
       {
@@ -1511,7 +1511,7 @@ export const PRINTED_PAPERS: Product[] = [
       {
         kind: 'callout',
         heading: 'Quoted Against a Specific Application',
-        body: 'Mycelium is a made-to-order moulded product with its own dies, lead times and minimum volumes, and these differ substantially from board packaging. We do not publish general figures for it. Tell us what needs protecting, the volumes involved and your timescale, and we will confirm what is achievable in writing.',
+        body: 'Mycelium is a made-to-order moulded product with its own dies, lead times and minimum volumes, and these differ substantially from board packaging. We do not publish general figures for it. Tell us what needs protecting, the volumes involved and your timescale, and we will confirm what is achievable by email.',
         pending: true,
       },
       {

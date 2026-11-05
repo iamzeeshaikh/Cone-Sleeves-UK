@@ -604,7 +604,7 @@ export const BUSINESS: BlogPost[] = [
         kind: 'bullets',
         heading: 'What You Should Be Asking Them',
         intro:
-          'All of these should be answerable in writing without hesitation:',
+          'All of these should be answerable by email without hesitation:',
         items: [
           'What exactly is the board grade, lining, ink system and finish being quoted?',
           'What is the minimum order quantity, and what is the lead time from artwork approval?',
@@ -613,7 +613,7 @@ export const BUSINESS: BlogPost[] = [
           'What happens if the delivered goods do not match the approved proof?',
         ],
         outro:
-          'A supplier reluctant to put any of these in writing is telling you something useful.',
+          'A supplier reluctant to confirm any of these by email is telling you something useful.',
       },
       {
         kind: 'prose',
@@ -640,7 +640,7 @@ export const BUSINESS: BlogPost[] = [
             body: 'A cone, a cup, a burger, a container. It removes more ambiguity than any description.',
           },
           {
-            title: 'Get the Full Specification in Writing',
+            title: 'Get the Full Specification Confirmed by Email',
             body: 'Board, lining, ink, finish, quantity, lead time and die terms, on the quote rather than in conversation.',
           },
           {
@@ -662,7 +662,7 @@ export const BUSINESS: BlogPost[] = [
         heading: 'On Price Comparisons',
         body: [
           'Two quotes for "cone sleeves" are rarely for the same thing. Board weight, lining, finish and quantity all move independently, and a cheaper quote often differs in one of them.',
-          'The only fair comparison is against an identical written specification. If you have one quote in hand, send its specification to the second supplier and ask them to price exactly that.',
+          'The only fair comparison is against an identical specification. If you have one quote in hand, send its specification to the second supplier and ask them to price exactly that.',
           'Where the prices then still differ substantially, that is worth asking about directly — there is usually a reason, and a good supplier will explain it.',
         ],
         link: {
@@ -676,7 +676,7 @@ export const BUSINESS: BlogPost[] = [
         heading: 'What We Would Want You to Ask Us',
         body: [
           'Everything on the list above. We would rather answer five specific questions before an order than deal with a mismatch afterwards.',
-          'The two we most want people to ask are what the specification actually is, in writing, and what happens if the delivered goods do not match the proof. Both are reasonable, and a supplier who hesitates on either has answered a different question.',
+          'The two we most want people to ask are what the specification actually is, confirmed by email, and what happens if the delivered goods do not match the proof. Both are reasonable, and a supplier who hesitates on either has answered a different question.',
         ],
       },
       {
@@ -693,7 +693,7 @@ export const BUSINESS: BlogPost[] = [
         heading: 'Switching Supplier Without Starting Again',
         body: [
           'If you already buy printed packaging, you are not starting from nothing. You have a size that works, artwork that has been through a press, and a usage figure based on real trade rather than a guess.',
-          'Send all three to any new supplier. A sample of your current packaging is worth more than a written specification, because it shows the board weight, the finish and the fit in a way a description cannot.',
+          'Send all three to any new supplier. A sample of your current packaging is worth more than a specification sheet, because it shows the board weight, the finish and the fit in a way a description cannot.',
           'The one thing that rarely transfers is the die. A die made by another supplier normally stays with them, so budget for a new one when you move, and treat that as a one-off rather than an ongoing cost.',
         ],
         link: {
@@ -706,23 +706,23 @@ export const BUSINESS: BlogPost[] = [
     faqs: [
       {
         q: 'Should we always take the cheapest quote?',
-        a: 'Only when the specifications genuinely match, which they usually do not. Board weight, lining and finish all move independently, so ask the second supplier to price the first one\'s written specification exactly.',
+        a: 'Only when the specifications genuinely match, which they usually do not. Board weight, lining and finish all move independently, so ask the second supplier to price the first one\'s full specification exactly.',
       },
       {
         q: 'Is it reasonable to ask for samples before ordering?',
         a: 'Entirely. What is available depends on the print method quoted for your job, and it is a fair question to put at quote stage rather than after you have committed.',
       },
       {
-        q: 'What should a supplier be able to confirm in writing?',
+        q: 'What should a supplier be able to confirm by email?',
         a: 'Board grade, lining, ink system, finish, minimum quantity, lead time from artwork approval, and what happens to the die at reorder. Any reluctance on those is worth noticing.',
       },
       {
-        q: 'What should a supplier confirm in writing?',
+        q: 'What should a supplier confirm by email?',
         a: 'Board grade, lining, ink system, finish, minimum quantity, lead time from artwork approval, and what happens to the die at reorder.',
       },
       {
         q: 'Is the cheapest quote usually comparable?',
-        a: 'Rarely, because specifications move independently. Send the first quote\'s written specification to the second supplier and ask them to price exactly that.',
+        a: 'Rarely, because specifications move independently. Send the first quote\'s full specification to the second supplier and ask them to price exactly that.',
       },
       {
         q: 'Should we expect samples?',

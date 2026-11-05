@@ -55,7 +55,7 @@ export const FOOD_BOXES: Product[] = [
           ['Supply', 'Flat-packed for assembly, or pre-formed'],
           ['Print', 'One colour to full CMYK'],
         ],
-        note: 'Board grades, minimum quantities and lead times are confirmed on the written quote.',
+        note: 'Board grades, minimum quantities and lead times are confirmed on the quote.',
       },
     ],
     faqs: [
@@ -786,7 +786,7 @@ export const BEVERAGE_SLEEVES: Product[] = [
       {
         kind: 'callout',
         heading: 'Recycled Content and Certification Confirmed per Order',
-        body: 'Which recycled-content boards and certifications are available depends on the specific stock a job runs on and what is in supply at the time. We confirm that in writing on your quote rather than publishing a blanket claim here.',
+        body: 'Which recycled-content boards and certifications are available depends on the specific stock a job runs on and what is in supply at the time. We confirm that on your quote rather than publishing a blanket claim here.',
         pending: true,
       },
     ],

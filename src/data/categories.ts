@@ -81,7 +81,7 @@ export const CATEGORIES: Category[] = [
           ['Food contact', 'Food-grade board and inks specified for direct contact — confirmed per order'],
         ],
         note:
-          'Minimum order quantities, lead times and pricing depend on board, print method and run length. We confirm all three in writing on your quote.',
+          'Minimum order quantities, lead times and pricing depend on board, print method and run length. We confirm all three on your quote.',
       },
       {
         kind: 'prose',
@@ -360,7 +360,7 @@ export const CATEGORIES: Category[] = [
           ['Assembly', 'Flat-packed for assembly on site, or pre-formed'],
         ],
         note:
-          'Board grammage options, lead times and minimum quantities are confirmed on the written quote for your specification.',
+          'Board grammage options, lead times and minimum quantities are confirmed on the quote for your specification.',
       },
     ],
     faqs: [
@@ -493,7 +493,7 @@ export const CATEGORIES: Category[] = [
       },
       {
         q: 'What grease-resistant grades do you use?',
-        a: 'Several, specified against your fryer rather than chosen generically. We confirm the grade in writing on the quote.',
+        a: 'Several, specified against your fryer rather than chosen generically. We confirm the grade by email with the quote.',
       },
       {
         q: 'Do these suit a market pitch?',
@@ -673,7 +673,7 @@ export const CATEGORIES: Category[] = [
           ['Run length', 'Cup dies favour volume; short runs are quoted differently'],
         ],
         note:
-          'Lead times, minimum quantities and unit pricing vary considerably across these options and are confirmed in writing per enquiry.',
+          'Lead times, minimum quantities and unit pricing vary considerably across these options and are confirmed by email per enquiry.',
       },
     ],
     faqs: [
@@ -1010,7 +1010,7 @@ export const CATEGORIES: Category[] = [
       },
       {
         q: 'Can you supply certification?',
-        a: 'What is available depends on the specific stock. We confirm it in writing on your quote rather than claiming it generally.',
+        a: 'What is available depends on the specific stock. We confirm it on your quote rather than claiming it generally.',
       },
     ],
   },
@@ -1483,7 +1483,7 @@ export const CATEGORIES: Category[] = [
             body: 'Stock has to reach every site and get to the front of the cupboard before the date, not on it.',
           },
           {
-            title: 'Confirm Print Lead Time in Writing',
+            title: 'Confirm Print Lead Time by Email',
             body: 'Lead time depends on the press, the run length and the season\'s workload. We confirm yours on the quote rather than quoting a general figure.',
           },
           {
