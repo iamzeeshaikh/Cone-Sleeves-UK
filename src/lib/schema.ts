@@ -149,7 +149,7 @@ function priceValidUntil(): string {
  * Deliberately unconditional and with no lookup behind it: an `offers` key
  * that is spread behind a truthy check silently ships product pages with no
  * offer at all, which is the failure this replaces. `PRICING.unitPrice` is
- * the same constant the visible "From £x.xx per …" line renders, so the
+ * the same constant the visible "Starting from £x.xx per …" line renders, so the
  * markup can never claim a price the page does not show.
  *
  * `hasMerchantReturnPolicy` is emitted because /returns-and-refunds/ states

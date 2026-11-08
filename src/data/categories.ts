@@ -81,7 +81,7 @@ export const CATEGORIES: Category[] = [
           ['Food contact', 'Food-grade board and inks specified for direct contact — confirmed per order'],
         ],
         note:
-          'Minimum order quantities, lead times and pricing depend on board, print method and run length. We confirm all three on your quote.',
+          'The minimum order is 100 sleeves. Lead times and pricing for your run depend on board, print method and quantity, and we confirm both on your quote.',
       },
       {
         kind: 'prose',
@@ -360,7 +360,7 @@ export const CATEGORIES: Category[] = [
           ['Assembly', 'Flat-packed for assembly on site, or pre-formed'],
         ],
         note:
-          'Board grammage options, lead times and minimum quantities are confirmed on the quote for your specification.',
+          'The minimum order is 100. Board grammage options and lead times are confirmed on the quote for your specification.',
       },
     ],
     faqs: [
@@ -673,7 +673,7 @@ export const CATEGORIES: Category[] = [
           ['Run length', 'Cup dies favour volume; short runs are quoted differently'],
         ],
         note:
-          'Lead times, minimum quantities and unit pricing vary considerably across these options and are confirmed by email per enquiry.',
+          'The minimum order is 100 cups. Lead times and pricing for larger runs vary considerably across these options and are confirmed by email per enquiry.',
       },
     ],
     faqs: [
@@ -711,7 +711,7 @@ export const CATEGORIES: Category[] = [
       },
       {
         q: 'What is the minimum order for printed cups?',
-        a: 'Higher than for sleeves, and set by the print method rather than a fixed figure. Send your annual usage and we will advise.',
+        a: 'The minimum order online is 100 cups. For larger runs, send your annual usage and we will advise on the print method that suits it.',
       },
       {
         q: 'Can we run several sizes in one order?',

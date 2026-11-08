@@ -57,7 +57,7 @@ export const TEL_HREF = `tel:${CONTACT.phoneE164}`;
 /**
  * Indicative starting unit price.
  *
- * One number, used by BOTH the visible "From £x.xx per …" line on a product
+ * One number, used by BOTH the visible "Starting from £x.xx per …" line on a product
  * page and the Offer in that page's structured data, so the two can never
  * drift apart. A priced listing whose price appears nowhere in the page text
  * is what Merchant Center treats as misrepresentation, so neither half of
@@ -94,9 +94,9 @@ export function priceUnit(categorySlug?: string): string {
   return (categorySlug && PRICE_UNIT_BY_CATEGORY[categorySlug]) || 'unit';
 }
 
-/** "From £0.30 per sleeve" — the one wording, built from the one number. */
+/** "Starting from £0.30 per sleeve" — the one wording, built from the one number. */
 export function fromPriceLine(categorySlug?: string): string {
-  return `From ${PRICING.display} per ${priceUnit(categorySlug)}`;
+  return `Starting from ${PRICING.display} per ${priceUnit(categorySlug)}`;
 }
 
 /** Google Maps search link, built from the address rather than a stored URL. */

@@ -25,7 +25,7 @@ const formId = `order-${slug}`;
   <p class="order-title" id={`${formId}-heading`}>Order {name.toLowerCase()}</p>
   <p class="order-from"><strong>Starting from {UNIT_PRICE_TEXT} per {unit}</strong></p>
   <p class="order-note">
-    {`Printed with your artwork on a die cut to your product. Order in runs of ${PACK_QTY}, up to ${MAX_QTY.toLocaleString('en-GB')} per line online. Delivered on national carriers to any UK address.`}
+    {`Printed with your artwork on a die cut to your product. Minimum order (MOQ) ${PACK_QTY} ${plural}, up to ${MAX_QTY.toLocaleString('en-GB')} per line online. Delivered on national carriers to any UK address.`}
   </p>
   <form
     method="get"

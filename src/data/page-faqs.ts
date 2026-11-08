@@ -158,8 +158,8 @@ export const PAGE_FAQS: Record<string, Faq[]> = {
       a: 'Because a unit price with no quantity, board, colour count or finish attached to it is a number that will be wrong when you order. Product pages carry an indicative figure to start from, but every job is quoted against its own specification, which is slower to read and considerably more accurate.',
     },
     {
-      q: 'Why are lead times and minimum quantities missing?',
-      a: 'They have not been confirmed for publication, so rather than invent figures that would bind the business to something it has not agreed, the pages that would carry them say plainly that they are pending. They will appear once confirmed.',
+      q: 'What is the minimum order, and why are lead times not listed?',
+      a: 'The minimum order (MOQ) is 100 per product, ordered online from any product page. Lead times have not been confirmed for publication, so rather than invent a figure that would bind the business to something it has not agreed, the lead time for your job is given with your proof.',
     },
     {
       q: 'Are there any certifications listed?',

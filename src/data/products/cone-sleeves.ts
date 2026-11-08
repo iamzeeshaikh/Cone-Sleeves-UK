@@ -42,7 +42,7 @@ export const CONE_SLEEVES: Product[] = [
           ['Sizing', 'From a sample cone or from measured diameter and slant height'],
         ],
         note:
-          'Minimum quantity, lead time and unit price depend on board, print method and run length, and are confirmed on your quote.',
+          'The minimum order is 100 sleeves. Lead time and the price for your run depend on board, print method and quantity, and are confirmed on your quote.',
       },
       {
         kind: 'bullets',
@@ -73,7 +73,7 @@ export const CONE_SLEEVES: Product[] = [
           },
           {
             title: 'Agree the Specification',
-            body: 'Board, finish, printed faces and whether you need a printed sample. We confirm lead time and minimum quantity here.',
+            body: 'Board, finish, printed faces and whether you need a printed sample. We confirm the lead time here; the minimum order is 100 sleeves.',
           },
           {
             title: 'Supply Artwork on the Die Line',
@@ -225,7 +225,7 @@ export const CONE_SLEEVES: Product[] = [
       },
       {
         q: 'Do you supply unprinted wrappers in small quantities?',
-        a: 'Plain stock has different economics from a printed run. Send the quantity you have in mind and we will tell you what is realistic rather than quoting a general minimum.',
+        a: 'Plain stock has different economics from a printed run, but the minimum order is the same 100 wrappers. Send the quantity you have in mind and we will price it.',
       },
     ],
     related: [
@@ -391,7 +391,7 @@ export const CONE_SLEEVES: Product[] = [
           ['Depth', 'Typically a short band; deeper wraps available'],
           ['Sizing', 'From a sample cone — recommended on this shape'],
         ],
-        note: 'Board weight, minimum quantity and lead time are confirmed per quote.',
+        note: 'Minimum order 100 sleeves. Board weight and lead time are confirmed per quote.',
       },
     ],
     faqs: [
@@ -650,7 +650,7 @@ export const CONE_SLEEVES: Product[] = [
     category: 'cone-sleeves',
     seoTitle: 'Small Cone Sleeves UK | Printed Mini Cone Wraps',
     seoDescription:
-      'Compact printed cone sleeves for mini cones, canapé service and dessert platters, with short runs quoted for UK event work.',
+      'Compact printed cone sleeves for mini cones, canapé service and dessert platters, with a minimum order of 100 for UK event work.',
     h1: 'Small Cone Sleeves',
     cardBlurb: 'Compact wraps for mini cones, tasters and dessert platters.',
     enquiryLabel: 'small cone sleeves',
@@ -682,7 +682,7 @@ export const CONE_SLEEVES: Product[] = [
         heading: 'Small Runs Are a Different Conversation',
         body: [
           'A wedding needs two hundred sleeves, not twenty thousand. That changes the sensible print method and it changes the economics.',
-          'Tell us the quantity in your first message. A short run is quoted differently from an ongoing supply, and there is no point pricing one as the other.',
+          'The minimum order is 100 sleeves, so event quantities are fine. Tell us the quantity in your first message: an event order is priced differently from an ongoing supply, and there is no point pricing one as the other.',
         ],
         link: {
           href: '/blog/printed-cone-sleeves-for-events-and-catering/',
@@ -699,9 +699,9 @@ export const CONE_SLEEVES: Product[] = [
           ['Print', 'Digital suits the short runs typical here'],
           ['Colours', 'Full colour, or plain board with a single foil-style spot colour'],
           ['Finish', 'Matt is the usual choice for table presentation'],
-          ['Quantity', 'Short runs quoted individually'],
+          ['Quantity', 'Minimum order 100 sleeves'],
         ],
-        note: 'Minimum quantities for short-run work are confirmed per enquiry.',
+        note: 'Event orders start at the 100-sleeve minimum; larger runs are priced on a custom quote.',
       },
     ],
     faqs: [
@@ -727,7 +727,7 @@ export const CONE_SLEEVES: Product[] = [
       },
       {
         q: 'Is there a minimum for a single event?',
-        a: 'It depends on the print method rather than a fixed rule. Digital printing makes a few hundred workable where a conventional press would not. Send the quantity and the date together.',
+        a: 'Yes, the minimum order is 100 sleeves. Digital printing makes a few hundred workable where a conventional press would not. Send the quantity and the date together.',
       },
       {
         q: 'Can the sleeves be foil blocked for a wedding?',

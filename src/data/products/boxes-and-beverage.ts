@@ -55,7 +55,7 @@ export const FOOD_BOXES: Product[] = [
           ['Supply', 'Flat-packed for assembly, or pre-formed'],
           ['Print', 'One colour to full CMYK'],
         ],
-        note: 'Board grades, minimum quantities and lead times are confirmed on the quote.',
+        note: 'Minimum order 100. Board grades and lead times are confirmed on the quote.',
       },
     ],
     faqs: [
@@ -418,7 +418,7 @@ export const BEVERAGE_SLEEVES: Product[] = [
           ['Finish', 'Usually unlaminated; laminated for cold cups'],
           ['Designs', 'Single design, or several split across one run'],
         ],
-        note: 'Minimum quantities depend on print method and are confirmed per quote.',
+        note: 'The minimum order is 100; the print method for your run is confirmed per quote.',
       },
       {
         kind: 'bullets',

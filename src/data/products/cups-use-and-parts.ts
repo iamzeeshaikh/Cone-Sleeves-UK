@@ -37,7 +37,7 @@ export const CUPS_BY_USE: Product[] = [
           ['Print', 'Flexo for long runs, digital for shorter runs or several designs'],
           ['Lids', 'Matched by rim diameter, not by stated volume'],
         ],
-        note: 'Minimum quantities on printed cups are higher than on sleeves, and are confirmed per quote.',
+        note: 'The minimum order for printed cups is 100, and larger runs are confirmed per quote.',
       },
       {
         kind: 'callout',

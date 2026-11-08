@@ -4,11 +4,10 @@
  * never trusts the browser) and the order emails.
  *
  * Every figure is one the site already publishes. The unit price is
- * PRICING.unitPrice, the same number the Product Offer and the visible "From
- * £0.30 per sleeve" line read. The site publishes no lead time and no single
- * minimum order quantity (both are confirmed on the quote), so the online
- * order runs in packs of 100 up to 5,000 per line and the lead time is given
- * with the proof. Delivery is on national carriers to any UK address, with
+ * PRICING.unitPrice, the same number the Product Offer and the visible "Starting
+ * from £0.30 per sleeve" line read. The minimum order (MOQ) is 100 per line,
+ * up to 5,000 per line online (owner 2026-11-08); the site publishes no lead
+ * time, so the lead time is given with the proof. Delivery is on national carriers to any UK address, with
  * carriage confirmed on the invoice (/delivery-information/), and prices are
  * excluding VAT. Payment is a PayPal invoice or a bank transfer invoice sent
  * after the digital proof is approved; no card is taken on the site and there
@@ -30,7 +29,7 @@ export const UNIT_PRICE_TEXT = money(UNIT_PRICE);
 /** Every quantity the order box and checkout offer: 100, 200 … 5,000. */
 export const QUANTITIES = Array.from({ length: MAX_QTY / PACK_QTY }, (_, i) => (i + 1) * PACK_QTY);
 
-/** Snaps any number to a legal run: a multiple of 100 between 100 and 5,000, or 0 if unusable. */
+/** Snaps any number to a legal quantity: a multiple of 100 between 100 and 5,000, or 0 if unusable. */
 export function normalizeQty(raw: unknown): number {
   const n = Math.round(Number(raw));
   if (!Number.isFinite(n) || n <= 0) return 0;

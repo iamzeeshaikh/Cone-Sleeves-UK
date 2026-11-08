@@ -1556,7 +1556,7 @@ export const PRINTED_PAPERS: Product[] = [
       },
       {
         q: 'Is there a minimum volume?',
-        a: 'Moulded dies are volume-sensitive, so there usually is. Send your annual quantity and we will tell you whether it is viable.',
+        a: 'The minimum order is 100. Moulded dies are volume-sensitive, so send your annual quantity and we will tell you how the price moves with volume.',
       },
       {
         q: 'Can we see a sample before committing?',

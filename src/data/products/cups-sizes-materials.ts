@@ -81,7 +81,7 @@ export const CUP_SIZES: Product[] = [
       },
       {
         q: 'What is the minimum order for sampling cups?',
-        a: 'It depends on the print method rather than a fixed rule. Sampling runs are often seasonal, so send the date as well as the quantity.',
+        a: 'The minimum order is 100 sampling cups. Sampling runs are often seasonal, so send the date as well as the quantity.',
       },
       {
         q: 'Can we print two colours at this size?',
