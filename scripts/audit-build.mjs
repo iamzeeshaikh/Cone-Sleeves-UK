@@ -231,7 +231,7 @@ for (const [path, file] of pages) {
 
     if (!href || href.startsWith('#')) continue;
     if (/^(mailto:|tel:|https?:)/.test(href)) {
-      if (href.startsWith('tel:') && href !== 'tel:+447458651107') {
+      if (href.startsWith('tel:') && href !== 'tel:+447458651107' && href !== 'tel:+447482797986') {
         fail(`${where}: unexpected tel link ${href}`);
       }
       if (href.includes('wa.me') && !href.includes('wa.me/447458651107')) {

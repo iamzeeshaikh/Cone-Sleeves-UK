@@ -4,7 +4,7 @@ import Breadcrumbs from '~/components/Breadcrumbs.astro';
 import Faqs from '~/components/Faqs.astro';
 import QuoteForm from '~/components/QuoteForm.astro';
 import { TOP_CATEGORIES, categoryPath } from '~/data/categories';
-import { CONTACT, TEL_HREF, SITE } from '~/config/site';
+import { CONTACT, TEL_HREF, TEL2_HREF, SITE } from '~/config/site';
 import { PAGE_FAQS } from '~/data/page-faqs';
 import * as schema from '~/lib/schema';
 
@@ -103,6 +103,9 @@ const graph = [
         <h2>Rather Talk?</h2>
         <p>
           <a href={TEL_HREF}>{CONTACT.phoneDisplay}</a>
+        </p>
+        <p>
+          <a href={TEL2_HREF}>{CONTACT.phone2Display}</a>
         </p>
         <p>
           <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>

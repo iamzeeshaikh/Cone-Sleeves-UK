@@ -20,6 +20,13 @@ export const CONTACT = {
   phoneE164: '+447458651107',
   /** Human-readable, used in visible text. */
   phoneDisplay: '+44 7458 651107',
+  /**
+   * Second line (rings in the CRM), added 2026-12-09. Visible contact spots
+   * only: structured data, policy pages, checkout and WhatsApp keep the
+   * first number.
+   */
+  phone2E164: '+447482797986',
+  phone2Display: '+44 7482 797986',
   /** wa.me requires the number without a leading plus. */
   whatsappNumber: '447458651107',
 } as const;
@@ -53,6 +60,7 @@ export const POSTAL_ADDRESS = {
 } as const;
 
 export const TEL_HREF = `tel:${CONTACT.phoneE164}`;
+export const TEL2_HREF = `tel:${CONTACT.phone2E164}`;
 
 /**
  * Indicative starting unit price.

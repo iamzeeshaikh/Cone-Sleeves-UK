@@ -13,7 +13,7 @@ import { relatedProducts } from '~/data/products';
 import { categoryBySlug, subcategoriesOf, categoryPath } from '~/data/categories';
 import { productImages } from '~/lib/images';
 import { legacyRating } from '~/lib/schema';
-import { whatsappHref, CONTACT, TEL_HREF, fromPriceLine, priceUnit } from '~/config/site';
+import { whatsappHref, CONTACT, TEL_HREF, TEL2_HREF, fromPriceLine, priceUnit } from '~/config/site';
 import * as schema from '~/lib/schema';
 
 interface Props {
@@ -237,6 +237,7 @@ const ordering = orderingByCategory[product.category] ?? orderingByCategory['con
       </div>
       <p class="talk-links">
         <a class="btn btn-primary" href={TEL_HREF}>{CONTACT.phoneDisplay}</a>
+        <a class="btn btn-primary" href={TEL2_HREF}>{CONTACT.phone2Display}</a>
         <a class="btn btn-outline" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
       </p>
     </section>

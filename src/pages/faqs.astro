@@ -2,7 +2,7 @@
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import Breadcrumbs from '~/components/Breadcrumbs.astro';
 import Faqs from '~/components/Faqs.astro';
-import { CONTACT, TEL_HREF, SITE } from '~/config/site';
+import { CONTACT, TEL_HREF, TEL2_HREF, SITE } from '~/config/site';
 import * as schema from '~/lib/schema';
 
 const path = '/faqs/';
@@ -156,6 +156,7 @@ const graph = [
       <p class="faq-cta-links">
         <a class="btn btn-primary" href="/request-a-quote/">Send an enquiry</a>
         <a class="btn btn-outline" href={TEL_HREF}>Call {CONTACT.phoneDisplay}</a>
+        <a class="btn btn-outline" href={TEL2_HREF}>Call {CONTACT.phone2Display}</a>
       </p>
       <p class="faq-cta-email">
         or email <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>

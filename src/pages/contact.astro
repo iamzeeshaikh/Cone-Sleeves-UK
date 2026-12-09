@@ -6,6 +6,7 @@ import QuoteForm from '~/components/QuoteForm.astro';
 import {
   CONTACT,
   TEL_HREF,
+  TEL2_HREF,
   whatsappHref,
   SITE,
   BUSINESS_PENDING,
@@ -64,6 +65,12 @@ const graph = [
         <span class="contact-kind">Telephone</span>
         <strong>{CONTACT.phoneDisplay}</strong>
         <span class="contact-note">Best for sizing and specification questions</span>
+      </a>
+
+      <a class="contact-card" href={TEL2_HREF}>
+        <span class="contact-kind">Telephone</span>
+        <strong>{CONTACT.phone2Display}</strong>
+        <span class="contact-note">Our second line, if the first one is busy</span>
       </a>
 
       <a class="contact-card" href={whatsappHref()} rel="noopener">

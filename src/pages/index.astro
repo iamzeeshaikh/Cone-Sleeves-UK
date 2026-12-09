@@ -11,7 +11,7 @@ import { productsInCategory, PRODUCT_COUNT } from '~/data/products';
 import { POSTS, postPath, readingTime } from '~/data/blog';
 import { CITIES } from '~/data/locations';
 import { primaryImage } from '~/lib/images';
-import { whatsappHref, CONTACT, TEL_HREF } from '~/config/site';
+import { whatsappHref, CONTACT, TEL_HREF, TEL2_HREF } from '~/config/site';
 import * as schema from '~/lib/schema';
 
 /**
@@ -278,6 +278,7 @@ const graph = [
         </p>
         <ul>
           <li><a href={TEL_HREF}>{CONTACT.phoneDisplay}</a></li>
+          <li><a href={TEL2_HREF}>{CONTACT.phone2Display}</a></li>
           <li><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>
           <li><a href={whatsappHref('custom printed cone sleeves')} rel="noopener">Message us on WhatsApp</a></li>
         </ul>
