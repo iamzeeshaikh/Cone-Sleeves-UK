@@ -22,8 +22,9 @@ export const CONTACT = {
   phoneDisplay: '+44 7458 651107',
   /**
    * Second line (rings in the CRM), added 2026-12-09. Visible contact spots
-   * only: structured data, policy pages, checkout and WhatsApp keep the
-   * first number.
+   * only: structured data, checkout and WhatsApp keep the first number.
+   * Policy pages (owner, 2026-12-10): only beside the first number where the
+   * policy text writes it (returns-and-refunds "Talk to Us").
    */
   phone2E164: '+447482797986',
   phone2Display: '+44 7482 797986',

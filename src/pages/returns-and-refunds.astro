@@ -1,6 +1,6 @@
 ---
 import TextPage from '~/layouts/TextPage.astro';
-import { CONTACT, TEL_HREF } from '~/config/site';
+import { CONTACT, TEL_HREF, TEL2_HREF } from '~/config/site';
 
 const path = '/returns-and-refunds/';
 ---
@@ -101,7 +101,7 @@ const path = '/returns-and-refunds/';
   <h2>Talk to Us</h2>
   <p>
     Most problems are resolved faster by a conversation than by an email chain. Call
-    <a href={TEL_HREF}>{CONTACT.phoneDisplay}</a> or email
+    <a href={TEL_HREF}>{CONTACT.phoneDisplay}</a>{' or '}<a href={TEL2_HREF}>{CONTACT.phone2Display}</a> or email
     <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> with your order reference.
   </p>
 </TextPage>
