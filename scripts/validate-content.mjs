@@ -261,6 +261,7 @@ function proseOf(record) {
     (s.steps || []).forEach((i) => { push(i?.title); push(i?.body); });
     (s.rows || []).forEach((r) => (r || []).forEach(push));
     if (s.link) push(s.link.sentence);
+    if (s.source) push(s.source.sentence);
   }
   for (const f of record.faqs || []) { push(f.q); push(f.a); }
   (record.paragraphs || []).forEach(push);
@@ -269,6 +270,13 @@ function proseOf(record) {
 
 function checkProse(owner, record) {
   for (const s of record.sections || []) checkLink(`${owner} §${s.heading}`, s.link);
+  for (const s of record.sections || []) {
+    if (!s.source) continue;
+    const where = `${owner} §${s.heading}`;
+    if (!/^https:\/\//.test(s.source.href)) fail(`${where}: source link must be an absolute https:// URL`);
+    if (!s.source.sentence?.includes('{link}')) fail(`${where}: source sentence has no {link} placeholder`);
+    if (!s.source.anchor?.trim()) fail(`${where}: source link has no anchor text`);
+  }
 
   // "best-before" is the legally correct UK term for a durability date and is
   // not the marketing superlative the banned list is aimed at.

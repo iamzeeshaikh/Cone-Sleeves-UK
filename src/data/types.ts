@@ -23,6 +23,8 @@ export interface ProseSection {
   body: string[];
   /** At most one contextual internal link per section. */
   link?: InternalLink;
+  /** At most one outside citation per section, opened in a new tab. */
+  source?: ExternalLink;
 }
 
 export interface BulletsSection {
@@ -32,6 +34,8 @@ export interface BulletsSection {
   items: string[];
   outro?: string;
   link?: InternalLink;
+  /** At most one outside citation per section, opened in a new tab. */
+  source?: ExternalLink;
 }
 
 export interface SpecsSection {
@@ -48,6 +52,8 @@ export interface StepsSection {
   intro?: string;
   steps: { title: string; body: string }[];
   link?: InternalLink;
+  /** At most one outside citation per section, opened in a new tab. */
+  source?: ExternalLink;
 }
 
 export interface UsesSection {
@@ -56,6 +62,8 @@ export interface UsesSection {
   intro?: string;
   items: { title: string; body: string }[];
   link?: InternalLink;
+  /** At most one outside citation per section, opened in a new tab. */
+  source?: ExternalLink;
 }
 
 export interface CalloutSection {
@@ -65,6 +73,8 @@ export interface CalloutSection {
   /** Rendered as a marked configuration field when the fact needs confirming. */
   pending?: boolean;
   link?: InternalLink;
+  /** At most one outside citation per section, opened in a new tab. */
+  source?: ExternalLink;
 }
 
 export interface CompareSection {
@@ -79,6 +89,15 @@ export interface CompareSection {
 export interface InternalLink {
   href: string;
   /** Descriptive anchor text — never "click here", "learn more" or "explore". */
+  anchor: string;
+  /** Sentence the anchor sits inside; `{link}` marks the anchor position. */
+  sentence: string;
+}
+
+/** A citation to an outside authority (standards body, regulator, university). */
+export interface ExternalLink {
+  /** Absolute https:// URL. */
+  href: string;
   anchor: string;
   /** Sentence the anchor sits inside; `{link}` marks the anchor position. */
   sentence: string;

@@ -54,6 +54,8 @@ export function wordCount(post: BlogPost): number {
     (any.rows as string[][] | undefined)?.forEach((r) => r.forEach(push));
     const link = any.link as { sentence?: string } | undefined;
     if (link?.sentence) push(link.sentence);
+    const source = any.source as { sentence?: string } | undefined;
+    if (source?.sentence) push(source.sentence);
   }
   for (const f of post.faqs ?? []) {
     push(f.q);

@@ -1,5 +1,5 @@
 ---
-import type { Section, InternalLink } from '~/data/types';
+import type { Section, InternalLink, ExternalLink } from '~/data/types';
 
 interface Props {
   sections: Section[];
@@ -16,7 +16,7 @@ const SubHeading = `h${level + 1}` as 'h3' | 'h4';
  * sentence with a `{link}` placeholder so the anchor always sits inside real
  * prose rather than being appended as a bare "read more".
  */
-function splitSentence(link: InternalLink) {
+function splitSentence(link: InternalLink | ExternalLink) {
   const [before, after] = link.sentence.split('{link}');
   return { before: before ?? '', after: after ?? '' };
 }
@@ -137,6 +137,14 @@ function splitSentence(link: InternalLink) {
           {splitSentence(section.link).before}
           <a href={section.link.href}>{section.link.anchor}</a>
           {splitSentence(section.link).after}
+        </p>
+      )}
+
+      {section.source && (
+        <p class="context-link context-source">
+          {splitSentence(section.source).before}
+          <a href={section.source.href} target="_blank" rel="noopener">{section.source.anchor}</a>
+          {splitSentence(section.source).after}
         </p>
       )}
     </section>

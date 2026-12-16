@@ -131,7 +131,7 @@ const toc = post.sections.map((s) => ({
         </ol>
       </nav>
 
-      <div class="article-body" data-article-body>
+      <div class="article-body post-body" data-article-body>
         <Sections sections={post.sections} />
         {post.faqs?.length ? <Faqs faqs={post.faqs} heading="Questions" id="article-faqs" /> : null}
       </div>

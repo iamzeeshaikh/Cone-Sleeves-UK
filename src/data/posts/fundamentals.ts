@@ -767,4 +767,225 @@ export const FUNDAMENTALS: BlogPost[] = [
       },
     ],
   },
+
+  {
+    slug: 'coated-paper-for-food-packaging-explained',
+    title: 'Coated Paper for Food Packaging: How Each Barrier Works',
+    seoTitle: 'Coated Paper for Food Packaging: Barriers Compared',
+    seoDescription:
+      'How greaseproof, glassine, parchment, waxed, silicone and poly-coated food papers resist grease and moisture, and which one suits your food.',
+    published: '2026-12-16',
+    author: 'Cone Sleeves UK',
+    topic: 'Materials',
+    standfirst:
+      'Two food papers can look identical on the counter and behave nothing alike once hot chips or a cold sandwich land on them. The difference is where the barrier comes from.',
+    imageFrom: 'custom-greaseproof-paper',
+    imageAlt: 'Printed greaseproof food wrapping sheets stacked flat with the Cone Sleeves mark',
+    related: [
+      'paperboard-options-for-printed-cone-sleeves',
+      'food-safe-considerations-for-cone-sleeve-packaging',
+      'reducing-packaging-waste-in-dessert-businesses',
+    ],
+    sections: [
+      {
+        kind: 'prose',
+        heading: 'Why the Barrier Matters More Than the Print',
+        body: [
+          'You order printed wrapping paper, the first box arrives, and within a week the sheets are going see-through under the fryer basket or sticking to warm cheese. The print was fine. The barrier was wrong for the food.',
+          'This post explains how food papers actually resist grease and moisture: the uncoated sheets that rely on dense fibre, the coated ones that rely on a layer added on top, and how heat, printing and disposal change the choice. It ends with a short sequence for picking a sheet before you ask for a price.',
+        ],
+        link: {
+          href: '/printed-papers-bags/food-papers/',
+          anchor: 'the full range of printed food papers',
+          sentence: 'If you already know the food and only need the format, {link} sets the sheets out side by side.',
+        },
+      },
+      {
+        kind: 'prose',
+        heading: 'Uncoated Does Not Mean Unprotected',
+        body: [
+          'The most common food paper in a British kitchen has no coating at all. Greaseproof paper gets its resistance from the way the pulp is treated: the fibres are refined for a long time until they swell and bond tightly, which leaves a sheet with very few open pores for oil to travel through.',
+          'Glassine starts the same way and then goes further. The finished sheet is passed through a stack of hard rollers under pressure, a step called supercalendering, which squeezes it denser still and turns it smooth and slightly translucent. That is why glassine feels almost like a thin film while greaseproof feels like paper.',
+          'Vegetable parchment is the third uncoated route. The base paper is run briefly through an acid bath, which partly dissolves the fibre surfaces so they fuse together, then the acid is washed out. The result is tough when wet and resists grease without anything sitting on top of the sheet.',
+          'Our view: for most hot savoury food handed over a counter, a good greaseproof grade is the right starting point, and anything more needs a reason.',
+        ],
+        link: {
+          href: '/custom-glassine-paper/',
+          anchor: 'translucent glassine sheets for bakery and confectionery',
+          sentence: 'Where you want the product to show through the wrap, {link} are worth a look.',
+        },
+      },
+      {
+        kind: 'compare',
+        heading: 'Coated and Uncoated Papers Side by Side',
+        intro:
+          'The split that matters is whether the barrier is the paper itself or a layer added to it. That one fact predicts most of how a sheet behaves.',
+        columns: ['Uncoated (greaseproof, glassine, parchment)', 'Coated (waxed, silicone, poly-coated)'],
+        rows: [
+          ['Where the barrier comes from', 'Dense, tightly bonded fibres', 'A wax, silicone or plastic layer on one or both faces'],
+          ['What it resists well', 'Oil and fat', 'Depends on the coating: moisture for wax and poly, sticking for silicone'],
+          ['Behaviour with heat', 'Copes with hot food at the counter', 'Wax softens with heat; silicone tolerates ovens; poly varies by grade'],
+          ['Printing', 'Absorbent surface, ink spreads slightly', 'Usually printed before coating, or needs an ink matched to the coating'],
+          ['Feel in the hand', 'Papery, soft fold', 'Slippery, waxy or slightly plastic'],
+          ['After use', 'Often binned because of food soiling', 'Coating makes it a mixed material in most collections'],
+        ],
+        outro:
+          'Neither column is better. A coated sheet is the right answer when the problem is moisture or sticking, and the wrong one when you are paying for a coating the food never needed.',
+      },
+      {
+        kind: 'bullets',
+        heading: 'What Each Coating Is Actually For',
+        intro: 'Coatings are added to solve a specific problem. Match the coating to the problem and the choice gets simple.',
+        items: [
+          'Wax (usually paraffin): stops moisture passing through, so a cold sandwich or a wedge of cheese does not turn the wrap soggy. It softens as it warms, which keeps it away from fryers and ovens.',
+          'Silicone: a thin release layer, most often on parchment, so baked goods and sticky toppings lift off cleanly. It is there for non-stick, not for printing on.',
+          'Polyethylene (poly) coating: a fine plastic film bonded to the paper, giving a strong liquid and moisture barrier. It is the same idea as the lining inside a paper cup and is common on freezer and meat wraps.',
+          'Water-based barrier coatings: dispersion coatings applied like a varnish, increasingly used as an alternative to poly film. Performance varies a lot between products, so judge them on a test with your food.',
+        ],
+        outro:
+          'If you cannot name the problem a coating solves for your menu, you probably do not need it.',
+        link: {
+          href: '/custom-wax-paper/',
+          anchor: 'waxed sheets for cold and ambient food',
+          sentence: 'For delis and cheese counters where moisture is the issue, {link} are the usual answer.',
+        },
+      },
+      {
+        kind: 'prose',
+        heading: 'Heat Is Where Most Wrong Choices Show Up',
+        body: [
+          'Paraffin wax melts at temperatures well below anything a kitchen oven runs at, and a wrap around a freshly grilled panini can be enough to soften it. You see it as a greasy sheen and wax transferring onto the bread. Waxed paper belongs with cold and room-temperature food.',
+          'Silicone-coated baking parchment is the sheet that goes into an oven. Manufacturers state a maximum temperature on the pack, commonly around 220°C, and that rating is the one to follow rather than a general rule.',
+          'Greaseproof sits in between. It handles hot food at the pass with no trouble, but it is not designed for baking and will stick to sugars and glazes. If a printed sheet is going into the oven with the product, say so at the start, because the ink then has to be specified for that heat as well.',
+        ],
+        link: {
+          href: '/custom-parchment-paper/',
+          anchor: 'printed parchment for baking and oven use',
+          sentence: 'When the paper and the product are baked together, {link} is the grade to specify.',
+        },
+      },
+      {
+        kind: 'prose',
+        heading: 'How Grease Resistance Is Measured',
+        body: [
+          'Paper mills grade grease resistance with what is called the kit test, set out in the TAPPI T 559 method. A series of numbered test solutions, made from castor oil and two solvents, gets progressively more aggressive. Drops are placed on the sheet for 15 seconds, and the highest number that leaves no dark stain is the kit rating, usually on a 1 to 12 scale.',
+          'A higher kit number means a more grease-resistant surface. It is a useful way to compare two greaseproof grades from the same kind of mill, and worth asking for if a supplier offers it.',
+          'It has limits. The method was designed mainly for surface-treated papers, so it says little about how a wax or poly coating will perform, and nothing about a burger sitting in a bag for twenty minutes. A real-world trial with your own food is still the test that counts.',
+        ],
+      },
+      {
+        kind: 'prose',
+        heading: 'Fluorochemical Treatments and What to Ask',
+        body: [
+          'For decades, some grease-resistant papers were made with fluorochemical treatments, part of the group of substances known as PFAS. They gave very high kit ratings on light, cheap sheets. They also persist in the environment, which is why they have been phased out of paper food packaging in several markets and are under close review elsewhere.',
+          'You do not need to become a chemist about this. Ask your supplier how the grease resistance is achieved on the grade you are buying. A refined greaseproof, a parchment or a named coating is a clear answer; a vague one is a reason to ask again.',
+          'Whatever the barrier, the general legal rule is the same: anything that touches food must not pass its components into the food in quantities that could harm health or spoil its taste, smell or appearance.',
+        ],
+        source: {
+          href: 'https://www.legislation.gov.uk/',
+          anchor: 'the official UK legislation website',
+          sentence: 'That rule is Article 3 of Regulation (EC) 1935/2004, and the retained text can be read on {link}.',
+        },
+      },
+      {
+        kind: 'steps',
+        heading: 'Choosing a Sheet in Five Questions',
+        intro: 'Work through these in order. Each answer narrows the field before the next one is asked.',
+        steps: [
+          {
+            title: 'What Is the Problem: Grease, Moisture or Sticking?',
+            body: 'Fried and fatty food points to greaseproof. Wet or chilled food points to waxed or poly-coated paper. Sticky, baked or glazed food points to silicone parchment.',
+          },
+          {
+            title: 'How Hot Is the Food When It Meets the Paper?',
+            body: 'Straight from the fryer or grill rules out wax. Oven temperatures rule out everything except a parchment rated for baking.',
+          },
+          {
+            title: 'How Long Does the Food Stay Wrapped?',
+            body: 'A cone of chips eaten at the counter asks far less of a sheet than a wrap that sits in a delivery bag. Specify for the longest holding time you see, not the average.',
+          },
+          {
+            title: 'Does the Paper Need to Print Cleanly?',
+            body: 'Uncoated sheets take ink readily with a little spread. Coated sheets are usually printed before coating, so tell us at the start which one you are after.',
+          },
+          {
+            title: 'Where Will the Used Sheet Go?',
+            body: 'If your customers bin it at the table, a coating changes little. If you make a disposal claim on the print, keep it to what a customer can actually do with that sheet.',
+          },
+        ],
+        link: {
+          href: '/custom-greaseproof-paper/',
+          anchor: 'printed greaseproof paper for hot food',
+          sentence: 'If the answers point to oil and heat, {link} is usually where the order lands.',
+        },
+      },
+      {
+        kind: 'prose',
+        heading: 'Disposal and the Claims You Print',
+        body: [
+          'A greasy sheet is a problem for paper recycling whatever it is made of, because food soiling contaminates the batch. Many UK councils tell residents to put greaseproof, waxed and baking paper in general waste for exactly that reason, and some add that the coating alone is enough to rule it out.',
+          'So be careful with recycling symbols on printed food paper. A plain uncoated sheet that stays clean has a better chance than a coated one, but the honest message on most food wrap is about using less of it: a sheet sized to the food, not one size for everything.',
+        ],
+      },
+      {
+        kind: 'prose',
+        heading: 'Before You Ask for a Quote',
+        body: [
+          'Write down three things: the food, the temperature it is served at, and how long it stays wrapped. Add the sheet size you use now if you have one, and whether the print needs to carry a logo only or a full repeat pattern.',
+          'With that, we can tell you which grade fits and whether a coating earns its place, and the paper, ink and finish are confirmed on your quote.',
+        ],
+        link: {
+          href: '/request-a-quote/',
+          anchor: 'send your food paper details for pricing',
+          sentence: 'When you have those answers, {link} and we will come back with a specification.',
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is greaseproof paper coated?',
+        a: 'Standard greaseproof is not. Its resistance comes from heavily refined fibres that pack into a dense sheet, so oil has no easy path through. Some grades add a light surface treatment, which is worth asking about when you compare suppliers.',
+      },
+      {
+        q: 'What is the difference between glassine and greaseproof paper?',
+        a: 'Glassine is greaseproof-type paper that has been pressed through hard rollers until it is denser, smoother and slightly see-through. It looks more refined in a bakery window, while greaseproof is softer and folds more easily around a burger.',
+      },
+      {
+        q: 'Can waxed paper go in the microwave?',
+        a: 'Brief reheating is a different situation from baking, but wax still softens as food heats up and can transfer onto it. For anything served hot, a greaseproof or parchment sheet avoids the question entirely.',
+      },
+      {
+        q: 'Why does greaseproof paper go transparent under chips?',
+        a: 'Oil filling the small gaps between fibres changes how light passes through the sheet, so it looks translucent. A little of this is normal with very oily food; heavy patches early in service suggest the grade is too light for the job.',
+      },
+      {
+        q: 'Is poly-coated paper the same as a plastic wrap?',
+        a: 'No. It is paper with a very thin plastic layer bonded to one face, so it still folds and prints like paper. The plastic layer gives a strong moisture barrier, which is why it is used for meat and freezer wraps.',
+      },
+      {
+        q: 'What does a kit rating of 12 mean?',
+        a: 'It means the sheet resisted the most aggressive test solution in the standard series without staining. Very high ratings were historically easier to reach with fluorochemical treatments, so ask how a high number was achieved as well as what it is.',
+      },
+      {
+        q: 'Do coatings change how a printed design looks?',
+        a: 'They can. A wax layer over ink slightly deepens and softens colours, while an uncoated sheet shows a little ink spread around fine lines. Keep small text and thin rules generous on either type.',
+      },
+      {
+        q: 'Can one paper cover both hot and cold items on our menu?',
+        a: 'Often a good greaseproof grade can, provided the cold items are not especially wet. Where a menu mixes chilled sandwiches with fried food, two sheets with the same printed design usually work better than one compromise.',
+      },
+      {
+        q: 'Is baking parchment the same as vegetable parchment?',
+        a: 'Not always. Vegetable parchment is the acid-treated base paper, and many baking papers add a silicone coating on top for release. Pack descriptions vary, so check whether a silicone layer is there if non-stick matters.',
+      },
+      {
+        q: 'Does food-grade ink make a coated paper food safe?',
+        a: 'The ink is one part of it. The base paper, the barrier and the ink all have to suit the food and the temperature, which is why we ask what the sheet will touch before specifying anything.',
+      },
+      {
+        q: 'Should we print on the coated side or the uncoated side?',
+        a: 'That depends on the coating and on which face touches the food. Usually the print goes on the side away from the food, and the order of printing and coating is set at the mill, so we confirm it per job.',
+      },
+    ],
+  },
 ];
