@@ -27,12 +27,6 @@ export const CONTACT = {
   whatsappNumber: '447458651107',
   /** The WhatsApp number as shown beside a WhatsApp label. */
   whatsappDisplay: '+44 7458 651107',
-  /**
-   * The number as written inside the frozen policy text (returns-and-refunds,
-   * delivery-information). Policy wording is not edited; nothing else uses this.
-   */
-  policyPhoneE164: '+447458651107',
-  policyPhoneDisplay: '+44 7458 651107',
 } as const;
 
 /**
@@ -64,8 +58,6 @@ export const POSTAL_ADDRESS = {
 } as const;
 
 export const TEL_HREF = `tel:${CONTACT.phoneE164}`;
-/** Only for the frozen policy text, see CONTACT.policyPhoneE164. */
-export const POLICY_TEL_HREF = `tel:${CONTACT.policyPhoneE164}`;
 
 /**
  * Indicative starting unit price.

@@ -1,6 +1,6 @@
 ---
 import TextPage from '~/layouts/TextPage.astro';
-import { CONTACT, TEL_HREF, POLICY_TEL_HREF } from '~/config/site';
+import { CONTACT, TEL_HREF } from '~/config/site';
 
 const path = '/delivery-information/';
 ---
@@ -103,7 +103,7 @@ const path = '/delivery-information/';
 
   <h2>Questions About a Delivery</h2>
   <p>
-    Call <a href={POLICY_TEL_HREF}>{CONTACT.policyPhoneDisplay}</a> or email
+    Call <a href={TEL_HREF}>{CONTACT.phoneDisplay}</a> or email
     <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> with your order reference and we
     will chase the carrier on your behalf.
   </p>
