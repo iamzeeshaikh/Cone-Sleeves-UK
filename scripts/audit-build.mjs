@@ -16,6 +16,7 @@ import { parseHTML } from 'linkedom';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist', 'client');
 const ORIGIN = 'https://conesleeves.co.uk';
+const POLICY_TEL_PAGES = new Set(['/returns-and-refunds/', '/delivery-information/']);
 
 if (!existsSync(dist)) {
   console.error('No build found at dist/client. Run `npm run build` first.');
@@ -231,7 +232,10 @@ for (const [path, file] of pages) {
 
     if (!href || href.startsWith('#')) continue;
     if (/^(mailto:|tel:|https?:)/.test(href)) {
-      if (href.startsWith('tel:') && href !== 'tel:+447458651107' && href !== 'tel:+447482797986') {
+      // One phone number site-wide (2026-12-17). The frozen policy text on the
+      // returns and delivery pages still writes the previous number.
+      const policyTel = POLICY_TEL_PAGES.has(path) && href === 'tel:+447458651107';
+      if (href.startsWith('tel:') && href !== 'tel:+447482797986' && !policyTel) {
         fail(`${where}: unexpected tel link ${href}`);
       }
       if (href.includes('wa.me') && !href.includes('wa.me/447458651107')) {

@@ -16,20 +16,23 @@ export const SITE = {
 
 export const CONTACT = {
   email: 'info@conesleeves.co.uk',
-  /** E.164, used for tel: links and structured data. */
-  phoneE164: '+447458651107',
-  /** Human-readable, used in visible text. */
-  phoneDisplay: '+44 7458 651107',
   /**
-   * Second line (rings in the CRM), added 2026-12-09. Visible contact spots
-   * only: structured data, checkout and WhatsApp keep the first number.
-   * Policy pages (owner, 2026-12-10): only beside the first number where the
-   * policy text writes it (returns-and-refunds "Talk to Us").
+   * The one phone number shown everywhere (owner, 2026-12-17): tel: links,
+   * visible text and structured data. E.164 form.
    */
-  phone2E164: '+447482797986',
-  phone2Display: '+44 7482 797986',
-  /** wa.me requires the number without a leading plus. */
+  phoneE164: '+447482797986',
+  /** Human-readable, used in visible text. */
+  phoneDisplay: '+44 7482 797986',
+  /** WhatsApp stays on its own number. wa.me requires it without a leading plus. */
   whatsappNumber: '447458651107',
+  /** The WhatsApp number as shown beside a WhatsApp label. */
+  whatsappDisplay: '+44 7458 651107',
+  /**
+   * The number as written inside the frozen policy text (returns-and-refunds,
+   * delivery-information). Policy wording is not edited; nothing else uses this.
+   */
+  policyPhoneE164: '+447458651107',
+  policyPhoneDisplay: '+44 7458 651107',
 } as const;
 
 /**
@@ -61,7 +64,8 @@ export const POSTAL_ADDRESS = {
 } as const;
 
 export const TEL_HREF = `tel:${CONTACT.phoneE164}`;
-export const TEL2_HREF = `tel:${CONTACT.phone2E164}`;
+/** Only for the frozen policy text, see CONTACT.policyPhoneE164. */
+export const POLICY_TEL_HREF = `tel:${CONTACT.policyPhoneE164}`;
 
 /**
  * Indicative starting unit price.

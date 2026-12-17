@@ -3,7 +3,7 @@ import TextPage from '~/layouts/TextPage.astro';
 import { PRODUCT_COUNT } from '~/data/products';
 import { TOP_CATEGORIES } from '~/data/categories';
 import { LOCATIONS } from '~/data/locations';
-import { CONTACT, TEL_HREF, BUSINESS_PENDING } from '~/config/site';
+import { CONTACT, TEL_HREF, BUSINESS_PENDING, whatsappHref } from '~/config/site';
 
 const path = '/about/';
 ---
@@ -89,7 +89,8 @@ const path = '/about/';
     Sizing questions are almost always quicker on the phone with the product in your hand.
   </p>
   <ul>
-    <li>Telephone and WhatsApp: <a href={TEL_HREF}>{CONTACT.phoneDisplay}</a></li>
+    <li>Telephone: <a href={TEL_HREF}>{CONTACT.phoneDisplay}</a></li>
+    <li>WhatsApp: <a href={whatsappHref()} rel="noopener">{CONTACT.whatsappDisplay}</a></li>
     <li>Email: <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>
   </ul>
 
