@@ -1398,6 +1398,46 @@ export const FOOD_TRAYS: Product[] = [
         },
       },
       {
+        kind: 'compare',
+        heading: 'Working Out the Hole and the Height',
+        intro:
+          'A cone narrows evenly from mouth to tip, so a hole that grips a third of the way down measures two thirds of the mouth. The height below it has to clear the rest of the cone.',
+        columns: ['Hole across', 'Height needed under the top face'],
+        rows: [
+          ['Example: 50mm mouth, 120mm long', '33mm', 'More than 80mm'],
+          ['Example: 65mm mouth, 150mm long', '43mm', 'More than 100mm'],
+          ['Example: 80mm mouth, 170mm long', '53mm', 'More than 113mm'],
+        ],
+        outro:
+          'Treat these as arithmetic, not stock sizes. Measure three or four cones from the same case, because baked cones vary, and work from the widest.',
+      },
+      {
+        kind: 'bullets',
+        heading: 'Spacing a Stand for More than One Cone',
+        intro: 'The scoop is wider than the cone, and it is the scoop that needs the room:',
+        items: [
+          'Set hole centres apart by the width of a full scoop plus a finger, not by the width of the cone.',
+          'Keep the outer holes in from the edge, so a tall serve does not hang past the base.',
+          'Fill from the middle outwards. A stand loaded along one side is the one that tips.',
+          'Leave a clear strip at the front if the stand carries a logo or a flavour card.',
+        ],
+        outro: 'If two flavours are going to touch, the stand needs fewer holes rather than a tighter grid.',
+      },
+      {
+        kind: 'compare',
+        heading: 'Board Holder or Acrylic Cone Stand',
+        intro:
+          'People searching for a cone stand are often choosing between these two. The holders on this page are board.',
+        columns: ['Printed board', 'Acrylic'],
+        rows: [
+          ['Lifespan', 'Replaced when marked or wet', 'Washed and used again'],
+          ['Storage', 'Flat until needed', 'Takes its full shape all year'],
+          ['Branding', 'Printed across the top face', 'Usually a sticker or an engraving'],
+          ['Leaves the shop', 'Yes, a customer can carry it away', 'No, it stays on the counter'],
+          ['Suits', 'Events, kiosks, kerbside and table service', 'A fixed counter with a sink nearby'],
+        ],
+      },
+      {
         kind: 'specs',
         heading: 'Specification',
         rows: [
@@ -1419,8 +1459,8 @@ export const FOOD_TRAYS: Product[] = [
         a: 'They need to be cut allowing for it, because the sleeve adds thickness at exactly the point the holder grips. Tell us if cones are sleeved first and we will size the hole accordingly.',
       },
       {
-        q: 'Do holders work with a sleeve already fitted?',
-        a: 'Only if cut allowing for it, because the sleeve adds thickness exactly where the holder grips. Tell us if cones are pre-sleeved.',
+        q: 'Is a cone stand the same thing as a cone holder?',
+        a: 'In everyday use, yes. Some people say stand for the piece on the counter and holder for the one a customer carries, so tell us which job it has to do.',
       },
       {
         q: 'How many cones should a holder take?',

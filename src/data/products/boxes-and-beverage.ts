@@ -431,6 +431,46 @@ export const BEVERAGE_SLEEVES: Product[] = [
         ],
         outro: 'A design that repeats around the circumference reads correctly however the cup is held.',
       },
+      {
+        kind: 'compare',
+        heading: 'Kraft or White Board for a Printed Sleeve',
+        intro: 'The board colour decides what your logo looks like before any ink goes down.',
+        columns: ['Kraft', 'White'],
+        rows: [
+          ['Dark one-colour logo', 'Reads clearly and looks plain and warm', 'Reads clearly with a crisper edge'],
+          ['Pale or pastel colours', 'Sink into the brown and disappear', 'Print close to the proof'],
+          ['Photographs', 'Turn muddy', 'Hold their detail on flat board'],
+          ['Exact brand colour', 'Needs a white underbase', 'The safer choice'],
+          ['Coffee splashes', 'Barely show', 'Show at once'],
+        ],
+      },
+      {
+        kind: 'steps',
+        heading: 'What We Need to Quote Branded Cup Sleeves',
+        steps: [
+          {
+            title: 'A Cup, or Its Brand and Size Code',
+            body: 'One for every size you want sleeved. The code is printed on the base.',
+          },
+          {
+            title: 'Your Logo File',
+            body: 'A vector file if you have one. If the logo only exists as a photo or a screenshot, say so early.',
+          },
+          {
+            title: 'The Number of Designs',
+            body: 'Four seasonal designs and one year-round design are priced differently, even at the same total.',
+          },
+          {
+            title: 'A Typical Week of Hot Drinks',
+            body: 'It tells us more than a round number, and it stops you filling a cupboard with last season\'s artwork.',
+          },
+        ],
+        link: {
+          href: '/blog/printed-coffee-cup-sleeves-guide/',
+          anchor: 'how to measure a cup with a strip of paper',
+          sentence: 'If posting a cup is awkward, the guide explains {link}.',
+        },
+      },
     ],
     faqs: [
       {
@@ -446,8 +486,8 @@ export const BEVERAGE_SLEEVES: Product[] = [
         a: 'On digital printing this is straightforward. The cost depends on how the quantity splits between designs, so send the split rather than a total.',
       },
       {
-        q: 'Will these fit cups we already buy?',
-        a: 'That is the intention. Send a cup or the brand and size code from the base, and the sleeve is cut to that circumference.',
+        q: 'Can a sleeve carry a loyalty stamp area?',
+        a: 'Yes, on unlaminated board, which takes a rubber stamp or a pen. A laminated face smudges, so mention stamping when you ask for the finish.',
       },
       {
         q: 'How many sleeve sizes will we need?',
@@ -613,6 +653,41 @@ export const BEVERAGE_SLEEVES: Product[] = [
           ['Sizing', 'From the cold cup circumference, which often differs from your hot cups'],
         ],
       },
+      {
+        kind: 'compare',
+        heading: 'Cold Sleeve by Type of Drink',
+        intro: 'What changes from drink to drink is how long the cup is held and how wet it gets.',
+        columns: ['What the cup does', 'What to ask for'],
+        rows: [
+          ['Soft drinks and squash', 'Sweats lightly and is finished quickly', 'Coated flat board'],
+          ['Iced coffee and iced tea', 'Stands in its own puddle for up to an hour', 'Coated face, set higher on the cup'],
+          ['Milkshakes and smoothies', 'Heavy, cold and held for longer', 'A deeper sleeve, so more fingers rest on board'],
+          ['Slush and crushed ice', 'Very cold, with a wet outside from the start', 'Laminated face and a close fit'],
+        ],
+      },
+      {
+        kind: 'steps',
+        heading: 'Testing a Sleeve on a Wet Cup',
+        intro: 'A dry sample always looks fine. This finds the problems before you order.',
+        steps: [
+          {
+            title: 'Fill the Cup and Wait Ten Minutes',
+            body: 'Use the real drink with the usual amount of ice, and leave it on the counter until water beads on the outside.',
+          },
+          {
+            title: 'Fit the Sleeve Then, Not Before',
+            body: 'Staff often sleeve a cup that is already wet, so test it that way. It should slide on without tearing.',
+          },
+          {
+            title: 'Lift It by the Sleeve Alone',
+            body: 'If the cup drops through your hand even slightly, the circumference needs to come in.',
+          },
+          {
+            title: 'Look at the Bottom Edge after Half an Hour',
+            body: 'That is where water collects. Softening, curling or smudged ink there means the face needs more protection.',
+          },
+        ],
+      },
     ],
     faqs: [
       {
@@ -628,8 +703,8 @@ export const BEVERAGE_SLEEVES: Product[] = [
         a: 'Because a cold cup sweats and the sleeve is wet from the outside in for its whole life. Uncoated board absorbs that and goes limp.',
       },
       {
-        q: 'Do cold drinks really need a sleeve?',
-        a: 'For grip rather than temperature. A wet cup is slippery, which is the complaint customers actually make.',
+        q: 'Is a cold drink sleeve the same as an iced coffee holder sleeve?',
+        a: 'The idea is the same, a board band that keeps a hand off a wet cup. Iced coffee is held for longer, so it usually needs the more protected face of the two.',
       },
       {
         q: 'Will the ink transfer to hands?',

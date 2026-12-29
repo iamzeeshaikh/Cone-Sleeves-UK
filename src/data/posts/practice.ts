@@ -549,6 +549,7 @@ export const PRACTICE: BlogPost[] = [
     seoDescription:
       'How to size, specify and design printed coffee cup sleeves, and why they usually beat printed cups for an independent café.',
     published: '2026-08-01',
+    updated: '2026-12-30',
     author: 'Cone Sleeves UK',
     topic: 'Beverage',
     standfirst:
@@ -585,6 +586,43 @@ export const PRACTICE: BlogPost[] = [
         },
       },
       {
+        kind: 'steps',
+        heading: 'Measuring a Cup with a Strip of Paper',
+        intro: 'You need a strip of paper, a pen and a ruler. It takes about a minute per cup.',
+        steps: [
+          {
+            title: 'Mark the Grip Point',
+            body: 'Pick up a filled cup as a customer would and put a pen dot level with your forefinger. That is usually about a third of the way down.',
+          },
+          {
+            title: 'Wrap the Strip Level with the Dot',
+            body: 'Keep it flat against the wall and snug. A paper cup tapers, so a strip that slopes will read long.',
+          },
+          {
+            title: 'Mark the Overlap and Measure Flat',
+            body: 'Lay the strip on a table and measure between the marks in millimetres. That figure is the circumference.',
+          },
+          {
+            title: 'Do It Again Lower Down',
+            body: 'Repeat about 50mm below the first mark. The difference between the two figures is the taper, and it sets how curved the sleeve has to be.',
+          },
+        ],
+      },
+      {
+        kind: 'specs',
+        heading: 'Cup Width to Sleeve Length',
+        intro:
+          'If you only have a ruler, measure straight across the cup at the grip point and multiply by 3.14. These are worked examples, before the glued overlap is added.',
+        rows: [
+          ['70mm across', '220mm around'],
+          ['75mm across', '236mm around'],
+          ['80mm across', '251mm around'],
+          ['85mm across', '267mm around'],
+          ['90mm across', '283mm around'],
+        ],
+        note: 'Every extra 5mm of cup width adds nearly 16mm of sleeve, which is why a sleeve that grips one cup spins on the next size down.',
+      },
+      {
         kind: 'compare',
         heading: 'Corrugated or Flat Board',
         intro:
@@ -616,6 +654,21 @@ export const PRACTICE: BlogPost[] = [
           'A single small logo placed once is the most common design mistake, because it faces away as often as towards.',
       },
       {
+        kind: 'compare',
+        heading: 'How Cup Sleeve Printing Is Quoted',
+        intro:
+          'Sleeves are printed flat, then cut and glued, so the choice of press comes down mostly to quantity and the number of designs.',
+        columns: ['Digital', 'Litho or flexo'],
+        rows: [
+          ['Setup', 'No plates to make', 'One plate for each colour'],
+          ['Suits', 'A first order or a seasonal set', 'One design reordered in volume'],
+          ['Several designs together', 'Little extra cost', 'Each design has its own setup'],
+          ['Matching a brand colour', 'Built from process inks, so close rather than exact', 'A mixed spot ink can be used'],
+        ],
+        outro:
+          'Give your real yearly usage as well as the first order quantity, and ask for both routes to be priced. A one-colour logo on kraft and a full-colour pattern on white can fall on different sides of that line.',
+      },
+      {
         kind: 'prose',
         heading: 'How Many Sizes You Actually Need',
         body: [
@@ -645,6 +698,11 @@ export const PRACTICE: BlogPost[] = [
           'A cup from your current stock, the number of sizes you carry, your realistic annual usage, and whether your trade is mostly hot or mostly iced.',
           'Those four things let us quote properly. Without them, any price is a guess, and the most common consequence is a sleeve that does not grip the cups you actually use.',
         ],
+        link: {
+          href: '/custom-printed-coffee-sleeves/',
+          anchor: 'printed coffee cup sleeves cut to your cup',
+          sentence: 'The board, print and finish options are listed with our {link}.',
+        },
       },
       {
         kind: 'bullets',
@@ -712,8 +770,8 @@ export const PRACTICE: BlogPost[] = [
         a: 'No, and that is the point. A sleeve is cut to the cup you already buy, so nothing in your supply has to change.',
       },
       {
-        q: 'How many sleeves will we get through?',
-        a: 'Count a typical week of takeaway hot drinks and whether every one gets a sleeve. Most people are surprised either way.',
+        q: 'Do branded cup sleeves need a plain cup underneath?',
+        a: 'No, though a busy printed cup competes with the sleeve. Plain white or kraft cups leave the sleeve to do the branding, and they are easier to replace if a supplier runs short.',
       },
       {
         q: 'Can we use sleeves on cold drinks?',

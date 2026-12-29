@@ -569,6 +569,20 @@ export const CATEGORIES: Category[] = [
         outro:
           'Whatever the design, keep the critical elements away from the glued seam — it sits at a different place on every cup.',
       },
+      {
+        kind: 'prose',
+        heading: 'Sleeves for Iced Coffee and Cold Drinks',
+        body: [
+          'An iced coffee sleeve has a different job from a hot one. There is no heat to keep off the hand. There is water, which beads on the cup, runs down to the sleeve and makes the whole thing slippery.',
+          'Ask for a coated or laminated outer face, give us the cold cup rather than the hot one, and expect the fit to be slightly closer, because a wet wall has less grip than a dry one.',
+          'Clear cold cups are often larger than the paper cups beside them and taper differently, so one sleeve rarely covers both.',
+        ],
+        link: {
+          href: '/custom-iced-coffee-sleeves/',
+          anchor: 'iced coffee sleeves made for long holding times',
+          sentence: 'Where drinks sit on a desk for an hour, look at {link}.',
+        },
+      },
     ],
     faqs: [
       {
@@ -1318,6 +1332,47 @@ export const CATEGORIES: Category[] = [
           'If lids are part of the plan, say so in the first message. Matching them afterwards means either accepting a loose fit or replacing stock you have already paid for.',
         ],
       },
+      {
+        kind: 'compare',
+        heading: 'Which Card Cup for Which Drink',
+        intro: 'Volumes below are the sizes cafés and offices commonly ask for, matched to how the cup is used.',
+        columns: ['Usual cup size', 'What to ask about'],
+        rows: [
+          ['Tasters and samples', '2oz to 4oz', 'A board heavy enough not to fold in the hand'],
+          ['Espresso and short coffees', '4oz', 'Whether it has to fit under your machine'],
+          ['Office tea and coffee', '8oz', 'A rim that takes a lid without bending'],
+          ['Takeaway flat white or latte', '8oz to 12oz', 'Lid match, and a sleeve for single-wall cups'],
+          ['Large coffee or hot chocolate', '16oz', 'How it is held when full and hot'],
+        ],
+      },
+      {
+        kind: 'steps',
+        heading: 'Matching a Lid to a Cardboard Cup',
+        intro: 'Lids fit the rolled rim, so the rim is the only measurement that counts.',
+        steps: [
+          {
+            title: 'Measure Across the Outside of the Rim',
+            body: 'Turn an empty cup upside down on paper, draw round it, and measure the widest line through the circle in millimetres.',
+          },
+          {
+            title: 'Check Three Cups from Different Cases',
+            body: 'If they differ by more than a millimetre, the rims have been squeezed in storage and should not be used as the pattern.',
+          },
+          {
+            title: 'Name the Drink',
+            body: 'A sip lid suits hot drinks, a flat lid takes a straw, and a domed lid leaves room for cream.',
+          },
+          {
+            title: 'Test It Full',
+            body: 'Fit the lid to a cup of hot water, tip it, and carry it down a corridor. An empty cup hides a poor match.',
+          },
+        ],
+        link: {
+          href: '/cardboard-cups-with-lids/',
+          anchor: 'cardboard cups and lids ordered as a set',
+          sentence: 'If you would rather not measure at all, {link} are matched before they reach you.',
+        },
+      },
     ],
     faqs: [
       {
@@ -1357,8 +1412,8 @@ export const CATEGORIES: Category[] = [
         a: 'They do, and conference and event caterers are among the main buyers where volume and a reliable rim matter more than finish.',
       },
       {
-        q: 'What sizes are available in this range?',
-        a: 'From small tasting cups to standard coffee sizes. Tell us the volume you pour and we will confirm what can be produced.',
+        q: 'Is a card cup the same as a cardboard cup?',
+        a: 'Yes. Card cup, cardboard cup and paper cup are used for the same lined board cup, so describe the drink and the size instead of worrying about the term.',
       },
     ],
   },
