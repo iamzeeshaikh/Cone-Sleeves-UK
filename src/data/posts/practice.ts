@@ -795,4 +795,236 @@ export const PRACTICE: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: 'why-are-water-cups-cone-shaped',
+    title: 'Why Are Water Cups Cone-Shaped? Cone vs Flat Cups',
+    seoTitle: 'Why Are Water Cups Cone-Shaped? Cone vs Flat Cups',
+    seoDescription:
+      'Why water coolers use cone-shaped paper cups, how much a cone really holds, and when a flat-bottomed cup is the better choice for your site.',
+    published: '2027-01-01',
+    author: 'Cone Sleeves UK',
+    topic: 'Beverage',
+    standfirst:
+      'A cup you cannot put down looks like a design mistake. At a water cooler or a tasting counter, it is the whole point.',
+    imageFrom: 'paper-cone-cups',
+    imageAlt: 'Plain white paper cone cup standing upside down on its rim against a purple background',
+    related: [
+      'coated-paper-for-food-packaging-explained',
+      'printed-coffee-cup-sleeves-guide',
+      'reducing-packaging-waste-in-dessert-businesses',
+    ],
+    sections: [
+      {
+        kind: 'prose',
+        heading: 'A Cup With Nowhere to Stand',
+        body: [
+          'If you are stocking a water cooler, a gym or a sampling counter, you will be offered two kinds of paper cup. One has a flat base and behaves like any other cup. The other comes to a point, tips over the moment you let go of it, and is still sold by the case.',
+          'The point has a purpose, and it also has costs. This article covers why the shape exists, how much water a cone holds in practice, which dispensers take it, and where a flat-bottomed cup is the more sensible order.',
+        ],
+      },
+      {
+        kind: 'prose',
+        heading: 'Why Water Cups Are Cone-Shaped',
+        body: [
+          'The main reason is behaviour. Nobody can set a cone down on a desk, a windowsill or the top of the cooler, so people fill it, drink it and bin it while they are still standing there. Flat cups get left half full, and then someone has to clear them.',
+          'The second reason is how a cone is made. It is a single piece of paper, rolled round, glued along one seam and usually finished with a curled rim. A flat-bottomed cup needs a separate base disc, and a second seal where that disc meets the wall.',
+          'The third is storage. Cones nest closely inside one another, so a long stack fits in a slim tube on the side of a cooler, and the curled rims give the dispenser something to grip.',
+        ],
+        link: {
+          href: '/paper-cone-cups/',
+          anchor: 'paper cone cups for dispensers and tasting',
+          sentence: 'If that describes your site already, we make {link} with or without a printed mark.',
+        },
+      },
+      {
+        kind: 'prose',
+        heading: 'Does a Cone Use Less Paper?',
+        body: [
+          'Usually, though the shape itself is not what saves it. A typical 4oz cone is about 70mm across the rim and 89mm deep, which works out at roughly 105 square centimetres of paper before the seam and rim. A flat cup holding the same amount needs nearly the same area.',
+          'The difference comes from what the paper has to do. A cone is held for a few seconds, never stands under its own load and has no base to seal, so it can be made from a lighter sheet. A flat cup needs enough stiffness to stand up, stay round and keep its base joint tight.',
+          'If material use is your reason for choosing cones, ask for the weight of one cup in grams for each option. That one number settles the question faster than any claim on a carton.',
+        ],
+      },
+      {
+        kind: 'compare',
+        heading: 'Cone Cups and Flat-Bottomed Cups Compared',
+        intro: 'Neither shape wins everywhere. Read down the column that matches how people will drink at your site.',
+        columns: ['Cone cup', 'Flat-bottomed cup'],
+        rows: [
+          ['Can be set down', 'No, it needs a hand or a holder', 'Yes, on any level surface'],
+          ['Typical use', 'One quick drink at the cooler', 'A drink carried back to a desk or table'],
+          ['Common cooler size', 'Around 4oz to 4.5oz', 'Around 7oz'],
+          ['Construction', 'One rolled piece with a single seam', 'Side wall plus a separate base'],
+          ['Abandoned cups', 'Rare, since it cannot be left standing', 'Common on desks and ledges'],
+          ['Refilling', 'Awkward, most people take a new one', 'Easy, the same person can reuse it'],
+          ['Hot drinks', 'Poor choice, nowhere to let it cool', 'Suitable if made for hot use'],
+          ['Print area', 'Small, and it tapers sharply', 'Larger and easier to read'],
+        ],
+        outro:
+          'The refilling row matters more than buyers expect. If your staff drink three cups in a row at the cooler, cones can mean three cups used instead of one.',
+      },
+      {
+        kind: 'bullets',
+        heading: 'How Much a Cone Cup Really Holds',
+        intro:
+          'A cone carries most of its volume near the rim, so a small gap at the top costs a lot of water. Taking that 70mm by 89mm cone, which holds about 114ml to the brim:',
+        items: [
+          'Filled to 10mm below the rim, it holds about 80ml, or roughly 70% of its stated size.',
+          'Filled to half its depth, it holds about 14ml, which is one eighth of the total and barely a mouthful.',
+          'A 30ml tasting pour comes nearly two thirds of the way up, so a small sample looks generous.',
+          'To serve 150ml of water, expect most people to fill a 4oz cone twice.',
+        ],
+        outro:
+          'Check the ounces too. A US fluid ounce is about 29.6ml and an imperial one about 28.4ml, so a 4oz cup may be listed as 118ml or 114ml. Compare cups in millilitres and ask whether the figure is to the brim.',
+        link: {
+          href: '/paper-cups/sizes/',
+          anchor: 'paper cup sizes listed by volume',
+          sentence: 'For flat-bottomed alternatives, {link} will help you compare like with like.',
+        },
+      },
+      {
+        kind: 'prose',
+        heading: 'Dispensers: Check Before You Switch Shape',
+        body: [
+          'Most cooler tubes are set up for one shape of cup. A tube made for flat cups may drop cones in clusters or hold on to them altogether. Some pull-type dispensers are adjustable and accept both, but treat that as something to confirm from the model details, not something to assume.',
+          'Rim diameter is the measurement that decides it. Two cones sold as 4oz can differ by several millimetres: published sizes run from about 63mm to 70mm across the top. A dispenser that suits one brand can be loose on the next.',
+          'Loading matters as well. Slide the whole stack in without squeezing it, keep the rims level, and never push a few loose cones on top of a part-used stack. Crushed rims are behind a good share of the jams blamed on the machine.',
+        ],
+        link: {
+          href: '/paper-water-cups/',
+          anchor: 'flat-bottomed water cups matched to a dispenser',
+          sentence: 'If your tube turns out to be the flat type, look at {link} instead of changing the hardware.',
+        },
+      },
+      {
+        kind: 'uses',
+        heading: 'Where Each Shape Earns Its Place',
+        intro: 'The question to ask is what happens in the thirty seconds after someone fills the cup.',
+        items: [
+          {
+            title: 'Gyms, Sports Halls and Corridors',
+            body: 'Cones suit these well. People drink on the spot, there is rarely a table, and a flat cup left on a floor soon becomes a spill.',
+          },
+          {
+            title: 'Offices and Meeting Rooms',
+            body: 'Flat cups are kinder here. Staff want to walk back to a desk, and a visitor handed a cone in a meeting has to hold it until it is empty.',
+          },
+          {
+            title: 'Tasting and Sampling Counters',
+            body: 'Cones work for a single cold pour. If a customer is also holding a spoon, a leaflet or a child, offer a small flat cup they can put down.',
+          },
+          {
+            title: 'Children and Anyone With Limited Grip',
+            body: 'Choose a flat base. A thin cone squeezed too hard folds at the rim, and it gives no second chance to someone who needs to change hands.',
+          },
+        ],
+        source: {
+          href: 'https://www.hse.gov.uk/pubns/indg293.htm',
+          anchor: 'HSE leaflet on welfare at work',
+          sentence:
+            'Employers should also know that drinking water for staff has to come with cups or a drinking fountain, as set out in the {link}.',
+        },
+      },
+      {
+        kind: 'steps',
+        heading: 'Choosing Between Cone and Flat in Five Steps',
+        intro: 'This takes about a day of light observation and saves a storeroom of the wrong cup.',
+        steps: [
+          {
+            title: 'Watch Where the Cups Go',
+            body: 'Stand near the cooler at a busy time. Count how many people drink there and how many walk away with the cup. A strong majority either way gives you the shape.',
+          },
+          {
+            title: 'Read the Dispenser Plate',
+            body: 'Note the make and model, and look up which shapes and rim diameters it accepts. If the plate has gone, photograph the tube and the cup that fits it now.',
+          },
+          {
+            title: 'Measure the Cup You Use Today',
+            body: 'Take the rim diameter across the outside of the curl, then the height. Measure three cups, since one may have been squashed in the sleeve.',
+          },
+          {
+            title: 'Test a Filled Sample',
+            body: 'Fill one and hold it for five minutes. Look for softening at the tip and damp along the seam. Nobody should take that long over a cone, so a cup that passes has margin to spare.',
+          },
+          {
+            title: 'Put the Bin in the Right Place',
+            body: 'With cones, the bin belongs within arm\'s reach of the cooler. Without one, used cones end up wedged behind the machine.',
+          },
+        ],
+      },
+      {
+        kind: 'prose',
+        heading: 'Linings, Waste and What to Tell Customers',
+        body: [
+          'Plain paper softens when it stays wet, so many cones carry a light wax or other barrier, while some are left untreated because the drink is gone in seconds. Flat cups, which may sit for an hour, normally have a fuller lining. Ask which one you are buying, because it affects both how the cup holds up and how it can be thrown away.',
+          'Do not assume that a paper cup belongs in the paper bin. Many UK councils keep paper cups out of household paper recycling because of the lining, and a business collection follows whatever the waste contractor accepts. Ask the contractor first, then write the sign above the bin.',
+          'For a permanent staff area, washable cups and a sink will often beat either type of disposable. Paper makes more sense for visitors, events and places with nowhere to wash up.',
+        ],
+        link: {
+          href: '/recyclable-paper-cups/',
+          anchor: 'paper cups chosen with recycling in mind',
+          sentence: 'Where disposal is the deciding factor, start with {link} and work back to the shape.',
+        },
+      },
+      {
+        kind: 'prose',
+        heading: 'What to Send When You Are Ready to Order',
+        body: [
+          'Send the dispenser make and model, the rim diameter and height of your current cup, and a note of what goes in it. Water, squash and a fruit juice sample ask different things of the paper.',
+          'If you want print, keep it to a small logo or one short line placed near the rim, where a cone is widest. Mixed sites can split the order too: cones beside the gym cooler, flat cups in reception.',
+        ],
+        link: {
+          href: '/request-a-quote/',
+          anchor: 'request a custom quote for cups',
+          sentence: 'With those details to hand, you can {link} and we will confirm the fit, paper and print.',
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: 'What are cone-shaped paper cups called?',
+        a: 'Most suppliers call them cone cups, paper cone cups or water cone cups. Search results also mix in snow cone cups, which look similar but are often larger and made for shaved ice, so check the volume and lining before you buy.',
+      },
+      {
+        q: 'How do you put down a cone cup if you have not finished?',
+        a: 'You need a holder, a rack with holes or an empty glass to stand it in. If people at your site keep asking for somewhere to rest the cup, that is a sign a flat-bottomed cup would serve them better.',
+      },
+      {
+        q: 'How many millilitres is a 4oz cone cup?',
+        a: 'About 114ml in imperial ounces or 118ml in US ounces, measured to the brim. A comfortable pour that does not spill is nearer 80ml, because the widest part of the cone is the part you leave empty.',
+      },
+      {
+        q: 'Do cone cups leak from the point?',
+        a: 'A well-made one should not in the short time it takes to drink. Leaks at the tip usually mean the paper was not rolled tightly or the cup has been left full. Fill a few samples and stand them in a glass to check.',
+      },
+      {
+        q: 'Can you drink squash or juice from a cone cup?',
+        a: 'Yes, for a quick serving, provided the barrier suits it. Acidic or sugary drinks can behave differently from water on a light coating, so mention them when you enquire and test a sample with the real drink.',
+      },
+      {
+        q: 'Are cone cups more hygienic than flat ones?',
+        a: 'They make accidental sharing less likely, since a used cone is rarely left standing beside the cooler. The cup itself is no cleaner. Hygiene still depends on a covered dispenser, clean hands when loading and a cooler that is regularly sanitised.',
+      },
+      {
+        q: 'Can cone cups be used for ice cream or chips?',
+        a: 'Water cones are the wrong product for both. They are made from light paper for a short cold drink, while chips need grease resistance and more stiffness, and an ice cream cone needs a sleeve that fits around the wafer.',
+      },
+      {
+        q: 'Is a cone cup the same as a cone sleeve?',
+        a: 'No. A cone cup is sealed to the tip and holds liquid by itself. A cone sleeve is a wrap that goes around an edible cone or a portion of food, and it may be open at the bottom.',
+      },
+      {
+        q: 'How many cups should we keep by a water cooler?',
+        a: 'Count what a normal day uses and keep enough for the gap between restocks, plus one spare stack. If you are moving from flat cups to cones, recount after a week, because smaller cups often mean more trips.',
+      },
+      {
+        q: 'How should spare cone cups be stored?',
+        a: 'Keep them dry, off the floor and in their original wrap until you load them. Paper takes up moisture from the air, and softened rims are more likely to stick together. Avoid stacking heavy cartons on top.',
+      },
+      {
+        q: 'Can we swap a flat-cup dispenser for a cone one?',
+        a: 'Often, yes, as many dispensers are separate units fixed to the side of the cooler. Ask whoever supplies or services the cooler before drilling or using adhesive, especially if the machine is rented.',
+      },
+    ],
+  },
 ];
